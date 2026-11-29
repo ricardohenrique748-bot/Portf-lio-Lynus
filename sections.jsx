@@ -226,6 +226,8 @@ function Icon({ name }) {
     cloud: <g {...p}><path d="M7 17a4 4 0 0 1-.4-8 5 5 0 0 1 9.6-1.6A3.6 3.6 0 0 1 16 15.8" /><path d="M7 17h9" /></g>,
     discount: <g {...p}><circle cx="12" cy="12" r="9" /><circle cx="9" cy="9" r="1.4" fill="currentColor" stroke="none" /><circle cx="15" cy="15" r="1.4" fill="currentColor" stroke="none" /><path d="M9 15l6-6" /></g>,
     cart: <g {...p}><path d="M3 4h2l2.4 11h10.2L20 8H6.2" /><circle cx="9" cy="19" r="1.4" /><circle cx="17" cy="19" r="1.4" /></g>,
+    receipt: <g {...p}><path d="M5 3v18l2-1.2 2 1.2 2-1.2 2 1.2 2-1.2 2 1.2 2-1.2V3l-2 1.2L15 3l-2 1.2L11 3 9 4.2 7 3z" /><path d="M9 9h6M9 13h6M9 17h3" /></g>,
+    car: <g {...p}><path d="M5 17H3v-4.5l2-5A2 2 0 0 1 6.9 6h10.2a2 2 0 0 1 1.9 1.5l2 5V17h-2" /><path d="M3 12.5h18M9 17h6" /><circle cx="7" cy="17" r="2" /><circle cx="17" cy="17" r="2" /></g>,
     box: <g {...p}><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z" /><path d="M3 7.5 12 12l9-4.5M12 12v9" /></g>,
     wrench: <path {...p} d="M14.7 6.3a4 4 0 0 0 5 5L21 13l-8 8-3-3 8-8M14.7 6.3 13 5l-3.5 3.5a4 4 0 0 0-5 5L3 15l3 3 1.5-1.5a4 4 0 0 0 5-5" />,
     users: <g {...p}><circle cx="9" cy="8" r="3.5" /><path d="M2.5 20a6.5 6.5 0 0 1 13 0" /><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.3a6.5 6.5 0 0 1 3.5 5.7" /></g>,
@@ -531,7 +533,7 @@ function SolucoesGrid() {
           {SOLUCOES.items.map((s) => {
             const Tag = s.href ? "a" : "div";
             return (
-              <Tag key={s.id} href={s.href} className="solucao-card glass">
+              <Tag key={s.id} href={s.href} className={"solucao-card glass" + (s.wide ? " solucao-wide" : "")}>
                 <div className="bento-icon"><Icon name={s.icon} /></div>
                 <h3 className="solucao-title">{s.title}</h3>
                 <p className="solucao-desc">{s.desc}</p>
