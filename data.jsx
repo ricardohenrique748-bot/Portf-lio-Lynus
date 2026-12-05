@@ -34,6 +34,7 @@ const NAV = {
     { label: "Serviços",    href: "#servicos" },
     { label: "Quem faz",    href: "#quem-faz" },
     { label: "Perguntas",   href: "#perguntas" },
+    { label: "Blog",        href: "blog.html" },
   ],
   cta: "Agendar diagnóstico",
 };
@@ -171,6 +172,7 @@ const FOOTER = {
       { label: "Serviços",    href: "#servicos" },
       { label: "Quem faz",    href: "#quem-faz" },
       { label: "Perguntas",   href: "#perguntas" },
+      { label: "Blog",        href: "blog.html" },
       { label: "Privacidade", href: "privacidade.html" },
     ] },
     { h: "Contato", items: [
