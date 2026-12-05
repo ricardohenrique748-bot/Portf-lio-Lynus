@@ -673,6 +673,7 @@ function CTASection() {
   const set = k => e => setForm(p => ({...p, [k]: e.target.value}));
   const send = e => {
     e.preventDefault();
+    const canal = e.nativeEvent.submitter?.value === 'email' ? 'email' : 'whatsapp';
     const nome = form.nome.trim();
     const empresa = form.empresa.trim();
     if (!nome || !empresa || !form.porte) {
@@ -682,8 +683,13 @@ function CTASection() {
     setError('');
     const msg = `Olá, Ricardo. Sou ${nome}, da ${empresa}. Temos ${form.porte} colaboradores. Área que mais precisa de controle: ${form.area}. Quero saber sobre o diagnóstico de processos.`;
     if (window.lynusSaveLead) window.lynusSaveLead({ nome, empresa, porte: form.porte, area: form.area });
-    if (window.lynusTrack) window.lynusTrack('lead', { method: 'formulario', porte: form.porte, area: form.area });
-    window.open(waLink(msg), '_blank', 'noopener');
+    if (window.lynusTrack) window.lynusTrack('lead', { method: canal === 'email' ? 'formulario-email' : 'formulario', porte: form.porte, area: form.area });
+    if (canal === 'email') {
+      const assunto = `Diagnóstico de processos — ${empresa}`;
+      window.location.href = `mailto:${CONTATO.email}?subject=${encodeURIComponent(assunto)}&body=${encodeURIComponent(msg)}`;
+    } else {
+      window.open(waLink(msg), '_blank', 'noopener');
+    }
   };
 
   return (
@@ -730,7 +736,8 @@ function CTASection() {
                 </div>
               </div>
               <p className="cf-error" role="alert">{error}</p>
-              <button className="btn btn-primary cf-submit" type="submit">Enviar pelo WhatsApp →</button>
+              <button className="btn btn-primary cf-submit" type="submit" value="whatsapp">Enviar pelo WhatsApp →</button>
+              <button className="btn btn-ghost cf-submit" type="submit" value="email">Enviar por e-mail</button>
               <small className="cf-note">{CONTATO.privacidade} <a href="privacidade.html" target="_blank" rel="noopener">Política de privacidade</a></small>
             </form>
           </div>

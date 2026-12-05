@@ -155,7 +155,7 @@ const FAQ = {
 
 const CONTATO = {
   title: "Descubra onde sua operação está perdendo dinheiro",
-  sub: "Preencha em 30 segundos. A conversa continua no WhatsApp, direto com o Ricardo.",
+  sub: "Preencha em 30 segundos. A conversa continua no WhatsApp ou por e-mail, direto com o Ricardo.",
   email: "ricardoluz@lynustech.com.br",
   local: "São José do Rio Preto, SP. Atendimento em todo o Brasil.",
   portes: ["até 20", "de 21 a 50", "de 51 a 200", "mais de 200"],
