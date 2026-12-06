@@ -259,7 +259,7 @@ html { scroll-behavior: smooth; }
   align-items: center;
   justify-content: center;
   gap: 36px;
-  animation: loaderOut 0.65s ease 1.4s forwards;
+  animation: loaderOut 0.65s ease 0.3s forwards;
 }
 @keyframes loaderOut {
   to { opacity: 0; pointer-events: none; }
@@ -296,13 +296,16 @@ html { scroll-behavior: smooth; }
   height: 100%;
   background: linear-gradient(90deg, var(--accent), var(--accent-2));
   border-radius: 2px;
-  animation: loaderFill 1.3s cubic-bezier(.25,.46,.45,.94) forwards;
+  animation: loaderFill 0.28s cubic-bezier(.25,.46,.45,.94) forwards;
 }
 @keyframes loaderFill {
   from { width: 0; }
   to   { width: 100%; }
 }
 
+@media (max-width: 899px) {
+  .page-loader { display: none; }
+}
 @media (prefers-reduced-motion: reduce) {
   .cursor-dot, .cursor-ring, .page-loader { display: none; }
   html { scroll-behavior: auto; }

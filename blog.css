@@ -48,6 +48,19 @@ li { margin-bottom: 8px; }
   font-weight: 600; font-size: 15px; text-decoration: none; }
 .btn:hover { filter: brightness(1.08); }
 .back-blog { display: inline-block; margin-top: 32px; font-size: 15px; }
+.crumbs { font-size: 14px; color: var(--text-3); margin: 0 0 18px; }
+.crumbs a { color: var(--text-3); text-decoration: none; }
+.crumbs a:hover { color: var(--text); }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+.btn-ghost { display: inline-block; padding: 11px 20px; border-radius: 10px; border: 1px solid var(--border);
+  color: var(--text); font-weight: 600; font-size: 15px; text-decoration: none; background: transparent; }
+.btn-ghost:hover { border-color: rgba(107, 138, 255, .45); }
+.faq details { border-top: 1px solid var(--border); padding: 12px 0; }
+.faq details:last-child { border-bottom: 1px solid var(--border); }
+.faq summary { cursor: pointer; color: var(--text); font-weight: 600; }
+.faq details p { margin: 8px 0 0; }
+.related { margin-top: 28px; font-size: 15px; }
+.related a { display: inline-block; margin: 0 14px 8px 0; }
 
 footer { border-top: 1px solid var(--border); padding: 24px 0; font-size: 13px; color: var(--text-3); }
 @media (max-width: 520px) { .top-links { gap: 14px; } .top-links .hide-sm { display: none; } }

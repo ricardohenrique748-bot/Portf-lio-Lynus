@@ -61,7 +61,7 @@ await Promise.all([
    Gera o HTML da página no build e grava dentro do <div id="root"> do
    index.html, para Google, IAs e redes sociais lerem o conteúdo sem rodar
    JavaScript. No navegador, o app.bundle.js substitui esse HTML normalmente. */
-const MOUNT = 'ReactDOM.createRoot(document.getElementById("root")).render(<App />);';
+const MOUNT = 'ReactDOM.hydrateRoot(document.getElementById("root"), <App />);';
 const appSrc = readFileSync("app.jsx", "utf8");
 if (!appSrc.includes(MOUNT)) throw new Error("prerender: linha de montagem do app.jsx mudou");
 
