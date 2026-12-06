@@ -1,26 +1,23 @@
-/* LYNUS TECH — Blog (blog.html e blog-*.html). Mesmo visual da privacidade.html. */
+/* LYNUS TECH — Blog (blog.html e blog-*.html). Menu e botões copiados do site principal (sections.css / styles.css). */
 :root {
   --bg: #0a0a0c;
   --surface: rgba(255, 255, 255, 0.024);
-  --surface-2: rgba(255, 255, 255, 0.05);
+  --surface-2: rgba(255, 255, 255, 0.045);
   --border: rgba(255, 255, 255, 0.08);
   --text: #f4f5f7;
   --text-2: #a6abb6;
   --text-3: #6b7080;
   --accent: #6b8aff;
+  --accent-2: #36d0e8;
+  --accent-soft: rgba(107, 138, 255, 0.14);
+  --accent-glow: rgba(107, 138, 255, 0.42);
   --font: "Geist", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--text-2); font-family: var(--font); font-size: 17px; line-height: 1.75; }
 a { color: var(--accent); }
 .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
-header { border-bottom: 1px solid var(--border); }
-header .wrap { display: flex; justify-content: space-between; align-items: center; height: 64px; gap: 16px; }
-.brand { color: var(--text); font-weight: 700; text-decoration: none; letter-spacing: .04em; }
-.top-links { display: flex; gap: 20px; font-size: 14px; }
-.top-links a { color: var(--text-2); text-decoration: none; }
-.top-links a:hover, .top-links a[aria-current="page"] { color: var(--text); }
-main { padding: 56px 0 72px; }
+main.wrap { padding-top: 122px; padding-bottom: 72px; } /* 66px do menu fixo + respiro */
 h1 { color: var(--text); font-size: clamp(28px, 5vw, 42px); line-height: 1.15; margin: 0 0 12px; letter-spacing: -.02em; }
 h2 { color: var(--text); font-size: 22px; line-height: 1.3; margin: 44px 0 12px; }
 h3 { color: var(--text); font-size: 18px; margin: 28px 0 8px; }
@@ -29,6 +26,39 @@ ul, ol { padding-left: 22px; }
 li { margin-bottom: 8px; }
 .lead { font-size: 19px; color: var(--text-2); margin: 0 0 40px; }
 .meta { color: var(--text-3); font-size: 14px; margin: 0 0 32px; }
+
+/* ---- Menu: igual ao do site principal ---- */
+.nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; border-bottom: 1px solid transparent;
+  transition: background .3s ease, border-color .3s ease, backdrop-filter .3s ease; }
+.nav-scrolled { background: rgba(10, 10, 12, 0.72); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-bottom-color: var(--border); }
+.nav .wrap { max-width: 1200px; padding: 0 28px; }
+.nav-inner { display: flex; align-items: center; height: 66px; gap: 28px; }
+.nav-links { display: flex; gap: 4px; margin: 0 auto 0 24px; }
+.nav-links a { font-size: 14px; line-height: 1.5; color: var(--text-2); text-decoration: none; font-weight: 500;
+  padding: 8px 13px; border-radius: 8px; transition: color .18s ease, background .18s ease; }
+.nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--text); background: var(--surface-2); }
+.nav-actions { display: flex; align-items: center; gap: 14px; }
+.wordmark { display: inline-flex; align-items: center; text-decoration: none; }
+.logo-mark { display: flex; align-items: flex-end; gap: 8px; }
+.logo-bars { display: flex; align-items: flex-end; gap: 3px; padding-bottom: 3px; height: 62px; }
+.logo-col { display: flex; flex-direction: column-reverse; gap: 2px; }
+.logo-px { width: 6px; height: 6px; border-radius: 1px; background: var(--accent); box-shadow: 0 0 5px var(--accent-soft);
+  animation: pxIn .3s cubic-bezier(.16,1,.3,1) both; }
+.logo-px-top { background: var(--accent-2); box-shadow: 0 0 8px var(--accent-2); }
+@keyframes pxIn { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+.logo-text { font-family: var(--font); font-size: 22px; font-weight: 700; letter-spacing: -0.025em; line-height: 1;
+  background: linear-gradient(120deg, var(--text) 30%, var(--accent)); -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent; animation: logoTxtIn .6s ease .35s both; }
+@keyframes logoTxtIn { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: none; } }
+
+/* ---- Botões: iguais aos do site principal ---- */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-family: var(--font); font-weight: 600;
+  font-size: 15px; line-height: 1; padding: 13px 20px; border-radius: 11px; border: 1px solid transparent; cursor: pointer;
+  text-decoration: none; white-space: nowrap; transition: transform .15s ease, box-shadow .2s ease; }
+.btn:active { transform: translateY(1px); }
+.btn-primary { background: var(--accent); color: #07080c; box-shadow: 0 10px 30px -10px var(--accent-glow), inset 0 1px 0 rgba(255,255,255,0.25); }
+.btn-primary:hover { box-shadow: 0 14px 38px -8px var(--accent-glow), inset 0 1px 0 rgba(255,255,255,0.35); transform: translateY(-1px); }
+.btn-sm { padding: 9px 15px; font-size: 13.5px; border-radius: 9px; }
 
 /* Lista de posts */
 .posts { display: grid; gap: 16px; padding: 0; list-style: none; }
@@ -44,23 +74,11 @@ li { margin-bottom: 8px; }
 .cta { margin-top: 56px; padding: 28px; border-radius: 16px; background: var(--surface); border: 1px solid rgba(107, 138, 255, .3); }
 .cta h2 { margin: 0 0 8px; font-size: 20px; }
 .cta p { margin: 0 0 18px; }
-.btn { display: inline-block; padding: 11px 20px; border-radius: 10px; background: var(--accent); color: #fff;
-  font-weight: 600; font-size: 15px; text-decoration: none; }
-.btn:hover { filter: brightness(1.08); }
 .back-blog { display: inline-block; margin-top: 32px; font-size: 15px; }
-.crumbs { font-size: 14px; color: var(--text-3); margin: 0 0 18px; }
-.crumbs a { color: var(--text-3); text-decoration: none; }
-.crumbs a:hover { color: var(--text); }
-.actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
-.btn-ghost { display: inline-block; padding: 11px 20px; border-radius: 10px; border: 1px solid var(--border);
-  color: var(--text); font-weight: 600; font-size: 15px; text-decoration: none; background: transparent; }
-.btn-ghost:hover { border-color: rgba(107, 138, 255, .45); }
-.faq details { border-top: 1px solid var(--border); padding: 12px 0; }
-.faq details:last-child { border-bottom: 1px solid var(--border); }
-.faq summary { cursor: pointer; color: var(--text); font-weight: 600; }
-.faq details p { margin: 8px 0 0; }
-.related { margin-top: 28px; font-size: 15px; }
-.related a { display: inline-block; margin: 0 14px 8px 0; }
 
 footer { border-top: 1px solid var(--border); padding: 24px 0; font-size: 13px; color: var(--text-3); }
-@media (max-width: 520px) { .top-links { gap: 14px; } .top-links .hide-sm { display: none; } }
+
+/* Celular: igual ao site principal, os links somem e ficam logo + botão */
+@media (max-width: 940px) { .nav-links { display: none; } .nav-actions { margin-left: auto; } }
+@media (max-width: 560px) { .nav .wrap { padding: 0 18px; } }
+@media (prefers-reduced-motion: reduce) { .logo-px, .logo-text { animation: none; } }
