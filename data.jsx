@@ -43,6 +43,10 @@ const NAV = {
 const WHATSAPP_NUMERO = "5599991754232";
 const waLink = (texto) => "https://wa.me/" + WHATSAPP_NUMERO + "?text=" + encodeURIComponent(texto);
 
+// Fora do português (idioma vem do i18n.js), o contato é só por e-mail: sem WhatsApp.
+const SO_EMAIL = typeof window !== "undefined" && (window.LYNUS_LANG || "pt") !== "pt";
+const EMAIL = "ricardoluz@lynustech.com.br";
+
 const HERO = {
   title: ["Sistemas sob medida", "feitos por quem já", "viveu a operação."],
   titleAccentLine: 2,
@@ -50,6 +54,8 @@ const HERO = {
   ctaPrimary: "Agendar diagnóstico",
   ctaSecondary: "Falar no WhatsApp",
   whatsapp: waLink("Olá, Ricardo. Vi o site da Lynus e quero entender o diagnóstico de processos."),
+  ctaEmail: "Enviar e-mail",
+  email: "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Diagnóstico de processos — Lynus"),
   note: "Atendimento em todo o Brasil, 100% remoto quando você preferir.",
 };
 
@@ -156,8 +162,10 @@ const FAQ = {
 
 const CONTATO = {
   title: "Descubra onde sua operação está perdendo dinheiro",
-  sub: "Preencha em 30 segundos. A conversa continua no WhatsApp ou por e-mail, direto com o Ricardo.",
-  email: "ricardoluz@lynustech.com.br",
+  sub: SO_EMAIL
+    ? "Preencha em 30 segundos. A conversa continua por e-mail, direto com o Ricardo."
+    : "Preencha em 30 segundos. A conversa continua no WhatsApp ou por e-mail, direto com o Ricardo.",
+  email: EMAIL,
   local: "São José do Rio Preto, SP. Atendimento em todo o Brasil.",
   portes: ["até 20", "de 21 a 50", "de 51 a 200", "mais de 200"],
   areas: ["Compras", "Estoque", "Manutenção e PCM", "RH e departamento pessoal", "Financeiro", "Várias áreas"],
@@ -188,7 +196,7 @@ const FOOTER = {
       { label: "Integrações e apps", href: "integracoes-e-apps.html" },
     ] },
     { h: "Contato", items: [
-      { label: "WhatsApp", href: waLink("Olá, Ricardo. Vi o site da Lynus."), external: true },
+      ...(SO_EMAIL ? [] : [{ label: "WhatsApp", href: waLink("Olá, Ricardo. Vi o site da Lynus."), external: true }]),
       { label: "ricardoluz@lynustech.com.br", href: "mailto:ricardoluz@lynustech.com.br" },
       { label: "São José do Rio Preto, SP" },
     ] },
@@ -248,4 +256,4 @@ const SOBRE = {
   },
 };
 
-window.LYNUS = { ACCENTS, applyAccent, hexToRgba, NAV, HERO, FEATURES, DIAGNOSTICO, SOLUCOES, VANTAGENS, PROCESSO, FAQ, CONTATO, FOOTER, SOBRE, WHATSAPP_NUMERO, waLink, observeVisible, startVisibility };
+window.LYNUS = { ACCENTS, applyAccent, hexToRgba, NAV, HERO, FEATURES, DIAGNOSTICO, SOLUCOES, VANTAGENS, PROCESSO, FAQ, CONTATO, FOOTER, SOBRE, WHATSAPP_NUMERO, waLink, SO_EMAIL, observeVisible, startVisibility };

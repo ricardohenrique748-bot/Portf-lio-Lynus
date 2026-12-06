@@ -67,6 +67,9 @@
   // Robô: sempre pt-BR, mesmo que haja um idioma salvo.
   // Humano: idioma escolhido no botão ou, na falta dele, o do navegador.
   var target = isCrawler() ? SOURCE : (saved || browserLang());
+  // Lido pelo site (data.jsx) e pelo CSS abaixo: fora do português, só contato por e-mail.
+  window.LYNUS_LANG = target;
+  if (target !== SOURCE) document.documentElement.classList.add("lynus-foreign");
 
   /* ---- Cookie que o Google Tradutor lê ---- */
   function cookieDomains() {
@@ -122,6 +125,8 @@
     "#lynus-lang li button:hover { background: rgba(255,255,255,0.08); }",
     "#lynus-lang li button[aria-current='true'] { color: #7cc4ff; }",
     "@media print { #lynus-lang { display: none; } }",
+    // Páginas estáticas (serviços): esconde os botões de WhatsApp fora do português.
+    "html.lynus-foreign a.btn[href*='wa.me/'] { display: none !important; }",
   ].join("\n");
   var style = document.createElement("style");
   style.textContent = css;

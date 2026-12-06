@@ -472,7 +472,9 @@ function Hero({ layout }) {
             <p className="hero-sub">{HERO.sub}</p>
             <div className="hero-cta">
               <a className="btn btn-primary" href="#contato">{HERO.ctaPrimary} →</a>
-              <a className="btn btn-ghost" href={HERO.whatsapp} target="_blank" rel="noopener noreferrer">{HERO.ctaSecondary}</a>
+              {window.LYNUS.SO_EMAIL
+                ? <a className="btn btn-ghost" href={HERO.email}>{HERO.ctaEmail}</a>
+                : <a className="btn btn-ghost" href={HERO.whatsapp} target="_blank" rel="noopener noreferrer">{HERO.ctaSecondary}</a>}
             </div>
             <p className="hero-note">{HERO.note}</p>
           </div>
@@ -690,13 +692,13 @@ function Faq() {
 }
 
 function CTASection() {
-  const { CONTATO, waLink } = window.LYNUS;
+  const { CONTATO, waLink, SO_EMAIL } = window.LYNUS;
   const [form, setForm] = React.useState({ nome: '', empresa: '', porte: '', area: CONTATO.areas[0] });
   const [error, setError] = React.useState('');
   const set = k => e => setForm(p => ({...p, [k]: e.target.value}));
   const send = e => {
     e.preventDefault();
-    const canal = e.nativeEvent.submitter?.value === 'email' ? 'email' : 'whatsapp';
+    const canal = SO_EMAIL || e.nativeEvent.submitter?.value === 'email' ? 'email' : 'whatsapp';
     const nome = form.nome.trim();
     const empresa = form.empresa.trim();
     if (!nome || !empresa || !form.porte) {
@@ -759,8 +761,8 @@ function CTASection() {
                 </div>
               </div>
               <p className="cf-error" role="alert">{error}</p>
-              <button className="btn btn-primary cf-submit" type="submit" value="whatsapp">Enviar pelo WhatsApp →</button>
-              <button className="btn btn-ghost cf-submit" type="submit" value="email">Enviar por e-mail</button>
+              {!SO_EMAIL && <button className="btn btn-primary cf-submit" type="submit" value="whatsapp">Enviar pelo WhatsApp →</button>}
+              <button className={"btn cf-submit " + (SO_EMAIL ? "btn-primary" : "btn-ghost")} type="submit" value="email">Enviar por e-mail{SO_EMAIL ? " →" : ""}</button>
               <small className="cf-note">{CONTATO.privacidade} <a href="privacidade.html" target="_blank" rel="noopener">Política de privacidade</a></small>
             </form>
           </div>
