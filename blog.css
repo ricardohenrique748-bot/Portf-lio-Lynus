@@ -88,6 +88,27 @@ li { margin-bottom: 8px; }
 .related a { display: inline-block; margin: 0 14px 8px 0; }
 .back-blog { display: inline-block; margin-top: 32px; font-size: 15px; }
 
+/* Comentários (comments.js). A seção nasce hidden e só aparece depois do load. */
+.comments { position: relative; margin-top: 48px; }
+.comments-count { color: var(--text-3); font-size: 14px; margin: 0 0 16px; }
+.comments-list { list-style: none; padding: 0; margin: 0 0 28px; display: grid; gap: 12px; }
+.comments-item { padding: 16px 18px; border-radius: 14px; background: var(--surface); border: 1px solid var(--border); }
+.comments-meta { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; color: var(--text-3); margin-bottom: 8px; }
+.comments-name { color: var(--text); font-weight: 600; }
+.comments-body { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; color: var(--text-2); }
+.comments-form { display: grid; gap: 12px; }
+.comments-label { display: grid; gap: 6px; font-size: 13px; color: var(--text-2); }
+.comments-input, .comments-text {
+  width: 100%; background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px;
+  padding: 12px 14px; color: var(--text); font: inherit;
+}
+.comments-text { min-height: 120px; resize: vertical; }
+.comments-input:focus, .comments-text:focus { outline: 2px solid rgba(107, 138, 255, .45); border-color: transparent; }
+.comments-error, .comments-ok { margin: 0; font-size: 14px; min-height: 1.2em; }
+.comments-error { color: #ff6b6b; }
+.comments-ok { color: #34e0a1; }
+.comments-hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+
 footer { border-top: 1px solid var(--border); padding: 24px 0; font-size: 13px; color: var(--text-3); }
 
 /* Celular: igual ao site principal, os links somem e ficam logo + botão */
