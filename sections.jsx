@@ -6,6 +6,11 @@ function ThreeBackground() {
   const canvasRef = useRef(null);
 
   useEffect(() => {
+    let stopped = false;
+    let teardown = () => {};
+
+    const start = () => {
+    if (stopped) return;
     const T = window.THREE;
     const canvas = canvasRef.current;
     if (!T || !canvas) return;
@@ -70,12 +75,22 @@ function ThreeBackground() {
     window.addEventListener('resize', onResize);
     canvas.classList.add('three-ready');
 
-    return () => {
+    teardown = () => {
       cancelAnimationFrame(rafId);
       window.removeEventListener('mousemove', onMouse);
       window.removeEventListener('scroll', onScroll);
       window.removeEventListener('resize', onResize);
       renderer.dispose();
+    };
+    };
+
+    if (window.THREE) start();
+    else window.addEventListener('three-ready', start, { once: true });
+
+    return () => {
+      stopped = true;
+      window.removeEventListener('three-ready', start);
+      teardown();
     };
   }, []);
 
@@ -127,11 +142,17 @@ function PageLoader() {
   const [gone, setGone] = useState(false);
 
   useEffect(() => {
+    const mobile = window.matchMedia('(max-width: 899px)').matches;
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (mobile || reduce) {
+      setGone(true);
+      return;
+    }
     document.body.style.overflow = 'hidden';
     const t = setTimeout(() => {
       document.body.style.overflow = '';
       setTimeout(() => setGone(true), 650);
-    }, 1400);
+    }, 300);
     return () => clearTimeout(t);
   }, []);
 
@@ -501,6 +522,7 @@ function Diagnostico() {
             ))}
           </ul>
           <a className="btn btn-primary" href="#contato">{DIAGNOSTICO.cta} →</a>
+          <p className="diag-more"><a href="diagnostico-de-processos.html">Como funciona o diagnóstico</a></p>
         </div>
         <div className="reveal">
           <h2 className="diag-title">{DIAGNOSTICO.title}</h2>
@@ -540,7 +562,7 @@ function SolucoesGrid() {
                 <ul className="solucao-itens">
                   {s.itens.map((it) => <li key={it}>{it}</li>)}
                 </ul>
-                {s.href && <span className="solucao-link">Ver demonstração <span>→</span></span>}
+                {s.href && <span className="solucao-link">Saiba mais <span>→</span></span>}
               </Tag>
             );
           })}
@@ -596,7 +618,8 @@ function Sobre() {
             {/* Ricardo */}
             <div className="sobre-founder">
               <div className="sobre-founder-avatar">
-                <img src={SOBRE.founder.photo} alt={SOBRE.founder.name} />
+                <img src={SOBRE.founder.photo} alt="Ricardo Henrique, fundador da Lynus Tecnologia"
+                  width="480" height="720" sizes="52px" loading="lazy" decoding="async" />
               </div>
               <div>
                 <strong>{SOBRE.founder.name}</strong>

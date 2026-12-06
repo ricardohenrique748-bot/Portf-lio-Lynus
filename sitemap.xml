@@ -1,16 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.lynustech.com.br/</loc><lastmod>2026-10-11</lastmod><priority>1.0</priority></url>
-  <url><loc>https://www.lynustech.com.br/pcm.html</loc><lastmod>2026-10-11</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.lynustech.com.br/compras.html</loc><lastmod>2026-10-11</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.lynustech.com.br/estoque.html</loc><lastmod>2026-10-11</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.lynustech.com.br/rh.html</loc><lastmod>2026-10-11</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.lynustech.com.br/financeiro.html</loc><lastmod>2026-10-11</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.lynustech.com.br/pdv.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.lynustech.com.br/oficina.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.lynustech.com.br/blog.html</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.lynustech.com.br/blog-sinais-sair-das-planilhas.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.lynustech.com.br/blog-estoque-que-nao-bate.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.lynustech.com.br/blog-manutencao-preventiva-pcm.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.lynustech.com.br/privacidade.html</loc><lastmod>2026-10-11</lastmod><priority>0.2</priority></url>
+  <url><loc>https://www.lynustech.com.br/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://www.lynustech.com.br/desenvolvimento-de-sistemas-sob-medida.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://www.lynustech.com.br/diagnostico-de-processos.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://www.lynustech.com.br/sistema-de-compras.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://www.lynustech.com.br/sistema-de-estoque-e-almoxarifado.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://www.lynustech.com.br/sistema-de-manutencao-pcm.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://www.lynustech.com.br/sistema-de-rh.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://www.lynustech.com.br/sistema-financeiro.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://www.lynustech.com.br/sistema-pdv.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://www.lynustech.com.br/sistema-para-oficina-mecanica.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://www.lynustech.com.br/integracoes-e-apps.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://www.lynustech.com.br/blog.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://www.lynustech.com.br/blog-sinais-sair-das-planilhas.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://www.lynustech.com.br/blog-estoque-que-nao-bate.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://www.lynustech.com.br/blog-manutencao-preventiva-pcm.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://www.lynustech.com.br/privacidade.html</loc><lastmod>2026-10-11</lastmod></url>
 </urlset>

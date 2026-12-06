@@ -790,7 +790,10 @@ select.cf-input option { background: var(--bg-2); color: var(--text); }
 .footer { border-top: 1px solid var(--border); padding: 60px 0 30px; position: relative; z-index: 1; background: var(--bg-2); }
 .footer-inner { display: grid; grid-template-columns: 1.4fr 3fr; gap: 48px; }
 .footer-brand p { font-size: 14px; color: var(--text-3); line-height: 1.6; margin-top: 16px; max-width: 280px; }
-.footer-cols { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.footer-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.diag-more { margin: 14px 0 0; font-size: 14px; }
+.diag-more a { color: var(--accent); text-decoration: none; }
+.diag-more a:hover { text-decoration: underline; }
 .footer-col h4 { font-size: 13px; font-weight: 600; margin-bottom: 14px; }
 .footer-col a { display: block; font-size: 13.5px; color: var(--text-3); text-decoration: none; padding: 5px 0; transition: color 0.18s; }
 .footer-col a:hover { color: var(--text); }

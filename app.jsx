@@ -16,33 +16,46 @@ function App() {
   useEffect(() => { window.LYNUS.applyAccent(t.accent); }, [t.accent]);
   useEffect(() => { document.body.setAttribute("data-bg", t.background); }, [t.background]);
 
-  /* GSAP animations */
+  /* GSAP animations. O texto do herói não começa invisível: isso atrasava o LCP. */
   useEffect(() => {
-    if (!window.gsap) return;
-    if (window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger);
+    let cancelled = false;
 
-    const D = 1.75;
-    gsap.fromTo('.hero-badge',      { y: 26, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: 'power3.out', delay: D });
-    gsap.fromTo('.hero-title span', { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.9, stagger: 0.11, ease: 'power3.out', delay: D + 0.14 });
-    gsap.fromTo('.hero-sub',        { y: 28, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, ease: 'power2.out', delay: D + 0.52 });
-    gsap.fromTo('.hero-cta',        { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: 'power2.out', delay: D + 0.68 });
-    gsap.fromTo('.hero-note', { y: 16, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: 'power2.out', delay: D + 0.82 });
-    gsap.fromTo('.trust',           { y: 16, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: 'power2.out', delay: D + 1.0 });
+    const run = () => {
+      if (cancelled || !window.gsap) return;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      if (window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger);
 
-    if (!window.ScrollTrigger) return;
+      const D = 0.2;
+      gsap.fromTo('.hero-badge',      { y: 16 }, { y: 0, duration: 0.6, ease: 'power3.out', delay: D });
+      gsap.fromTo('.hero-title span', { y: 18 }, { y: 0, duration: 0.7, stagger: 0.08, ease: 'power3.out', delay: D });
+      gsap.fromTo('.hero-sub',        { y: 14 }, { y: 0, duration: 0.55, ease: 'power2.out', delay: D + 0.08 });
+      gsap.fromTo('.hero-cta',        { y: 12 }, { y: 0, duration: 0.5, ease: 'power2.out', delay: D + 0.12 });
+      gsap.fromTo('.hero-note',       { y: 10 }, { y: 0, duration: 0.45, ease: 'power2.out', delay: D + 0.16 });
+      gsap.fromTo('.trust',           { y: 10 }, { y: 0, duration: 0.45, ease: 'power2.out', delay: D + 0.2 });
 
-    gsap.utils.toArray('.reveal').forEach(el => {
-      gsap.fromTo(el, { y: 52, opacity: 0 },
-        { y: 0, opacity: 1, duration: 0.95, ease: 'power3.out',
-          scrollTrigger: { trigger: el, start: 'top 87%', once: true } });
-    });
+      if (!window.ScrollTrigger) return;
 
-    gsap.fromTo('.bento-card', { y: 44, opacity: 0 },
-      { y: 0, opacity: 1, duration: 0.6, stagger: 0.07, ease: 'power2.out',
-        scrollTrigger: { trigger: '.dores-grid', start: 'top 82%', once: true } });
+      gsap.utils.toArray('.reveal').forEach(el => {
+        if (el.classList.contains('hero-copy')) return;
+        gsap.fromTo(el, { y: 52, opacity: 0 },
+          { y: 0, opacity: 1, duration: 0.95, ease: 'power3.out', immediateRender: false,
+            scrollTrigger: { trigger: el, start: 'top 87%', once: true } });
+      });
 
-    gsap.to('.bg-layer .glow',   { y: 180, ease: 'none', scrollTrigger: { scrub: 2 } });
-    gsap.to('.bg-layer .glow-2', { y: -100, ease: 'none', scrollTrigger: { scrub: 3 } });
+      gsap.fromTo('.bento-card', { y: 44, opacity: 0 },
+        { y: 0, opacity: 1, duration: 0.6, stagger: 0.07, ease: 'power2.out', immediateRender: false,
+          scrollTrigger: { trigger: '.dores-grid', start: 'top 82%', once: true } });
+
+      gsap.to('.bg-layer .glow',   { y: 180, ease: 'none', scrollTrigger: { scrub: 2 } });
+      gsap.to('.bg-layer .glow-2', { y: -100, ease: 'none', scrollTrigger: { scrub: 3 } });
+    };
+
+    if (window.gsap) run();
+    else window.addEventListener('gsap-ready', run, { once: true });
+    return () => {
+      cancelled = true;
+      window.removeEventListener('gsap-ready', run);
+    };
   }, []);
 
   /* 3D card tilt */
@@ -116,4 +129,4 @@ function App() {
   );
 }
 
-ReactDOM.createRoot(document.getElementById("root")).render(<App />);
+ReactDOM.hydrateRoot(document.getElementById("root"), <App />);

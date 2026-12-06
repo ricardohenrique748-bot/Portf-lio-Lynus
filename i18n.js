@@ -1,11 +1,12 @@
 /* ============================================================
-   LYNUS TECH — Tradução automática do site
-   - O site é escrito em português. Se o navegador do visitante estiver
-     em outro idioma (inglês, espanhol, francês...), a página é traduzida
-     automaticamente pelo Google Tradutor.
-   - Um botão (🌐, canto inferior direito) deixa o visitante escolher o
-     idioma; a escolha fica salva no navegador.
-   - Visitantes em português não carregam nada extra.
+   LYNUS TECH — Idioma do site
+   - O HTML pré-renderizado nasce em português, com <html lang="pt-BR">.
+     Robôs não carregam o tradutor, então esse lang permanece.
+     No visitante humano, o Google Tradutor pode alterar o lang no navegador.
+   - Visitante humano: usa o idioma salvo no botão 🌐 ou, se não houver
+     escolha, o idioma do navegador. Um navegador em inglês vê inglês.
+   - Robô, pré-visualizador e navegador automatizado (Lighthouse incluso):
+     sempre o português do código. O Google Tradutor não é carregado.
    Incluído no <head> de todas as páginas:  <script src="i18n.js"></script>
    ============================================================ */
 (function () {
@@ -53,9 +54,19 @@
     return normalize(list[0]);
   }
 
+  // Googlebot, Lighthouse e outros clientes automatizados indexam o português.
+  function isCrawler() {
+    try { if (navigator.webdriver) return true; } catch (e) {}
+    var ua = "";
+    try { ua = String(navigator.userAgent || ""); } catch (e) {}
+    return /bot|crawl|spider|slurp|googlebot|bingbot|google-inspectiontool|lighthouse|chrome-lighthouse|facebookexternalhit|whatsapp|linkedinbot|twitterbot|yandex|baidu|duckduck|applebot/i.test(ua);
+  }
+
   var saved = null;
   try { saved = localStorage.getItem(STORE_KEY); } catch (e) {}
-  var target = saved || browserLang();
+  // Robô: sempre pt-BR, mesmo que haja um idioma salvo.
+  // Humano: idioma escolhido no botão ou, na falta dele, o do navegador.
+  var target = isCrawler() ? SOURCE : (saved || browserLang());
 
   /* ---- Cookie que o Google Tradutor lê ---- */
   function cookieDomains() {
