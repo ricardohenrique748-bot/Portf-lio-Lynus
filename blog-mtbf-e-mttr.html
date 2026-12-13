@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MTBF e MTTR: o que são, como calcular e exemplo prático — Lynus</title>
+  <meta name="description" content="MTBF e MTTR com fórmula e exemplo: como calcular o tempo médio entre falhas e o tempo médio de reparo, chegar à disponibilidade e evitar erros comuns." />
+  <link rel="canonical" href="https://www.lynustech.com.br/blog-mtbf-e-mttr.html" />
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+  <link rel="icon" type="image/png" href="/icon-192.png" sizes="192x192" />
+  <link rel="icon" type="image/png" href="/icon-512.png" sizes="512x512" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://www.lynustech.com.br/blog-mtbf-e-mttr.html" />
+  <meta property="og:title" content="MTBF e MTTR: o que são, como calcular e como usar na manutenção" />
+  <meta property="og:description" content="MTBF e MTTR com fórmula e exemplo: como calcular o tempo médio entre falhas e o tempo médio de reparo, chegar à disponibilidade e evitar erros comuns." />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Lynus Tecnologia" />
+  <meta property="og:image" content="https://www.lynustech.com.br/og-image.png" />
+  <meta property="article:published_time" content="2026-12-13" />
+  <meta property="article:modified_time" content="2026-12-13" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "MTBF e MTTR: o que são, como calcular e como usar na manutenção",
+      "description": "MTBF e MTTR com fórmula e exemplo: como calcular o tempo médio entre falhas e o tempo médio de reparo, chegar à disponibilidade e evitar erros comuns.",
+      "datePublished": "2026-12-13",
+      "dateModified": "2026-12-13",
+      "inLanguage": "pt-BR",
+      "author": {
+        "@type": "Person",
+        "name": "Ricardo Henrique Pereira da Luz",
+        "url": "https://www.linkedin.com/in/ricardohenriquepereiradaluz/"
+      },
+      "publisher": {
+        "@id": "https://www.lynustech.com.br/#org"
+      },
+      "image": "https://www.lynustech.com.br/og-image.png",
+      "mainEntityOfPage": "https://www.lynustech.com.br/blog-mtbf-e-mttr.html",
+      "keywords": "mtbf e mttr, mtbf, mttr, como calcular mtbf, fórmula mtbf, mttf e mtbf, disponibilidade, indicadores de manutenção"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qual a diferença entre MTBF e MTTR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O MTBF mede quanto tempo, em média, o equipamento funciona entre uma falha e outra. O MTTR mede quanto tempo, em média, leva para colocar o equipamento de volta em operação depois de uma falha. O primeiro mostra confiabilidade. O segundo mostra a velocidade da manutenção."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é a fórmula do MTBF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MTBF = tempo total de operação ÷ número de falhas no período. O tempo de operação é o tempo em que o equipamento esteve disponível e funcionando, sem contar as horas paradas em reparo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é a fórmula do MTTR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MTTR = tempo total parado em reparo corretivo ÷ número de reparos no período. A empresa precisa definir se conta só o tempo de mão na máquina ou todo o tempo parado, incluindo espera de peça, e manter a mesma regra em todos os meses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como calcular a disponibilidade com MTBF e MTTR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Disponibilidade = MTBF ÷ (MTBF + MTTR). Com MTBF de 120 horas e MTTR de 5 horas, a disponibilidade é 120 ÷ 125 = 96%."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Manutenção preventiva entra no cálculo do MTBF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. O MTBF conta falhas, ou seja, paradas não planejadas. A preventiva programada é tempo planejado e deve ser registrada à parte, para não distorcer o indicador."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dá para calcular MTBF e MTTR em planilha?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dá, desde que cada falha esteja registrada em uma ordem de serviço com data e hora de início e fim, equipamento e tipo de manutenção. O problema costuma ser a qualidade do registro, não a conta."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://www.lynustech.com.br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.lynustech.com.br/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MTBF e MTTR",
+          "item": "https://www.lynustech.com.br/blog-mtbf-e-mttr.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="blog.css" />
+  <script src="tracking.js"></script>
+  <script src="i18n.js"></script>
+</head>
+<body>
+  <nav class="nav"><div class="wrap nav-inner"><a class="wordmark" href="index.html" aria-label="Lynus Tech"><div class="logo-mark"><div class="logo-bars" aria-hidden="true"><div class="logo-col"><div class="logo-px" style="animation-delay:0.00s"></div><div class="logo-px logo-px-top" style="animation-delay:0.04s"></div></div><div class="logo-col"><div class="logo-px" style="animation-delay:0.07s"></div><div class="logo-px" style="animation-delay:0.11s"></div><div class="logo-px" style="animation-delay:0.15s"></div><div class="logo-px logo-px-top" style="animation-delay:0.19s"></div></div><div class="logo-col"><div class="logo-px" style="animation-delay:0.14s"></div><div class="logo-px" style="animation-delay:0.18s"></div><div class="logo-px" style="animation-delay:0.22s"></div><div class="logo-px" style="animation-delay:0.26s"></div><div class="logo-px" style="animation-delay:0.30s"></div><div class="logo-px logo-px-top" style="animation-delay:0.34s"></div></div><div class="logo-col"><div class="logo-px" style="animation-delay:0.21s"></div><div class="logo-px" style="animation-delay:0.25s"></div><div class="logo-px" style="animation-delay:0.29s"></div><div class="logo-px" style="animation-delay:0.33s"></div><div class="logo-px logo-px-top" style="animation-delay:0.37s"></div></div><div class="logo-col"><div class="logo-px" style="animation-delay:0.28s"></div><div class="logo-px" style="animation-delay:0.32s"></div><div class="logo-px logo-px-top" style="animation-delay:0.36s"></div></div></div><span class="logo-text">LYNUS</span></div></a><div class="nav-links"><a href="index.html#diagnostico">Diagnóstico</a><a href="index.html#servicos">Serviços</a><a href="index.html#quem-faz">Quem faz</a><a href="index.html#perguntas">Perguntas</a><a href="blog.html" aria-current="page">Blog</a></div><div class="nav-actions"><a class="btn btn-primary btn-sm" href="index.html#contato">Agendar diagnóstico</a></div></div></nav>
+  <script src="logo.js"></script>
+
+
+  
+  <main class="wrap">
+    <nav class="crumbs" aria-label="Trilha"><a href="index.html">Início</a> · <a href="blog.html">Blog</a> · MTBF e MTTR</nav>
+    <article>
+      <h1>MTBF e MTTR: o que são, como calcular e como usar na manutenção</h1>
+      <p class="meta">Manutenção e PCM · 13 de dezembro de 2026 · Ricardo Henrique Pereira da Luz · Leitura de 9 minutos</p>
+
+<p class="lead">MTBF e MTTR são os dois indicadores de manutenção mais usados para medir confiabilidade. O MTBF diz quanto tempo o equipamento funciona, em média, entre uma falha e outra. O MTTR diz quanto tempo, em média, a equipe leva para colocá-lo de volta em operação. Juntos, eles mostram a disponibilidade do equipamento e onde a manutenção está perdendo horas.</p>
+
+      <p>O texto traz as fórmulas, um exemplo com números de uma escavadeira, a diferença para o MTTF e os erros de registro que mais distorcem o resultado. Vale para frota, máquinas de linha amarela, linha de produção e instalações.</p>
+
+      <h2>O que é MTBF (tempo médio entre falhas)</h2>
+      <p>MTBF vem do inglês <em>Mean Time Between Failures</em>, ou tempo médio entre falhas. Ele mede a <strong>confiabilidade</strong> de um equipamento que pode ser consertado: quanto maior o MTBF, mais tempo a máquina roda sem parar de surpresa.</p>
+      <p>Um MTBF de 120 horas quer dizer que, no período analisado, o equipamento quebrou em média uma vez a cada 120 horas de operação. Não quer dizer que a próxima falha vai acontecer exatamente na hora 120. É uma média, e só faz sentido com um volume mínimo de falhas registradas.</p>
+
+      <h2>O que é MTTR (tempo médio de reparo)</h2>
+      <p>MTTR vem de <em>Mean Time To Repair</em>, ou tempo médio de reparo. Ele mede a <strong>manutenibilidade</strong>: a rapidez com que a equipe identifica o problema, consegue a peça, conserta e libera o equipamento. Quanto menor o MTTR, menos tempo a operação fica esperando.</p>
+      <p>Um MTTR alto nem sempre é culpa do mecânico. Muitas vezes o tempo vai embora na espera da peça, na aprovação da compra ou no deslocamento até a frente de serviço. Por isso o registro precisa separar essas etapas.</p>
+
+      <h2>Como calcular o MTBF e o MTTR: fórmulas</h2>
+
+      <h3>Fórmula do MTBF</h3>
+      <p><strong>MTBF = tempo total de operação ÷ número de falhas</strong></p>
+      <p>O tempo de operação é o tempo em que o equipamento esteve disponível e funcionando no período. Ele exclui as horas paradas em reparo. Para máquinas com horímetro ou veículos com hodômetro, use as horas ou os quilômetros rodados em vez do calendário.</p>
+
+      <h3>Fórmula do MTTR</h3>
+      <p><strong>MTTR = tempo total parado em reparo ÷ número de reparos</strong></p>
+      <p>Defina por escrito o que entra no tempo de reparo. Há empresas que contam só o tempo de mão na máquina. Outras contam desde a parada até a liberação, incluindo espera de peça. As duas formas existem. O que não pode é mudar a regra de um mês para o outro.</p>
+
+      <h3>Disponibilidade a partir dos dois</h3>
+      <p><strong>Disponibilidade = MTBF ÷ (MTBF + MTTR)</strong></p>
+      <p>É a porcentagem do tempo em que o equipamento esteve pronto para trabalhar. Aumentar o MTBF e reduzir o MTTR são os dois caminhos para subir esse número.</p>
+
+      <h2>Exemplo prático: uma escavadeira com 4 falhas no mês</h2>
+      <p>Uma escavadeira estava programada para trabalhar 500 horas no mês. Ela teve 4 falhas não planejadas, e somando o tempo parado em cada uma deu 20 horas.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Dado</th><th>Cálculo</th><th>Resultado</th></tr></thead>
+          <tbody>
+            <tr><td>Horas programadas</td><td>—</td><td>500 h</td></tr>
+            <tr><td>Horas paradas em reparo</td><td>soma das 4 paradas</td><td>20 h</td></tr>
+            <tr><td>Tempo de operação</td><td>500 − 20</td><td>480 h</td></tr>
+            <tr><td>MTBF</td><td>480 ÷ 4</td><td>120 h</td></tr>
+            <tr><td>MTTR</td><td>20 ÷ 4</td><td>5 h</td></tr>
+            <tr><td>Disponibilidade</td><td>120 ÷ (120 + 5)</td><td>96%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>A conta fecha pelos dois lados: 480 horas operando em 500 programadas também dá 96%. Se no mês seguinte o MTBF cair para 80 horas com o mesmo MTTR, a disponibilidade vai para cerca de 94%. Parece pouco, mas são 10 horas a menos de máquina trabalhando, em um mês só e em um equipamento só.</p>
+
+      <h2>MTBF, MTTR e MTTF: qual a diferença</h2>
+      <ul>
+        <li><strong>MTBF</strong> (tempo médio entre falhas): para itens que são consertados e voltam a operar, como um motor, uma bomba ou um caminhão.</li>
+        <li><strong>MTTR</strong> (tempo médio de reparo): quanto tempo cada conserto leva, do jeito que a empresa definiu.</li>
+        <li><strong>MTTF</strong> (<em>Mean Time To Failure</em>, tempo médio até a falha): para itens que não são consertados, só trocados, como uma lâmpada, um rolamento ou um fusível. Mede a vida média até a primeira e única falha.</li>
+      </ul>
+      <p>Na prática, o MTBF fica com o equipamento e o MTTF com o componente que vai para o lixo. Os dois ajudam a decidir o intervalo de troca na <a href="blog-manutencao-preventiva-pcm.html">manutenção preventiva</a>.</p>
+
+      <h2>Erros comuns que distorcem MTBF e MTTR</h2>
+
+      <h3>Contar preventiva como falha</h3>
+      <p>Troca de óleo programada não é falha. Se a parada planejada entra no número de falhas, o MTBF cai sem motivo e esconde o efeito do plano. Cada ordem de serviço precisa dizer se é corretiva, preventiva ou preditiva.</p>
+
+      <h3>Usar o calendário quando a máquina tem horímetro</h3>
+      <p>Um caminhão que ficou 10 dias no pátio sem rodar não teve 240 horas de operação. Para frota e máquinas, horímetro e hodômetro dão um MTBF que conversa com o uso real. A leitura precisa ser lançada com a mesma frequência, de preferência no apontamento diário.</p>
+
+      <h3>Misturar equipamentos diferentes na mesma média</h3>
+      <p>Uma média da frota inteira esconde o equipamento que puxa o número para baixo. Calcule por equipamento, depois por modelo ou família. É assim que aparece a máquina que já passou do ponto de reforma.</p>
+
+      <h3>Fechar a ordem de serviço dias depois</h3>
+      <p>Quando a OS é preenchida no fim da semana, a hora de início e de fim vira estimativa. O MTTR passa a medir a memória de quem preencheu. O registro precisa nascer na hora, de preferência no celular, perto do equipamento.</p>
+
+      <h3>Não separar o tempo de espera</h3>
+      <p>Se a falha durou 12 horas e 9 foram de espera por peça, o problema é de estoque e compras, não da oficina. Separe pelo menos três tempos: diagnóstico, espera de peça e execução.</p>
+
+      <h2>Como melhorar o MTBF e reduzir o MTTR</h2>
+      <ul>
+        <li><strong>Ataque as falhas que se repetem.</strong> Ordene as corretivas por equipamento e por causa. Duas ou três causas costumam responder pela maior parte das paradas.</li>
+        <li><strong>Ajuste o plano preventivo pelo histórico.</strong> Se a correia quebra sempre perto de 800 horas, trocar a cada 1.000 horas está tarde.</li>
+        <li><strong>Deixe as peças críticas no estoque.</strong> Ponto de pedido e estoque mínimo para os itens que param o equipamento reduzem o MTTR mais do que qualquer ferramenta nova. A <a href="blog-curva-abc-estoque.html">curva ABC de estoque</a> ajuda a decidir onde investir.</li>
+        <li><strong>Padronize o diagnóstico.</strong> Checklist de inspeção e histórico do equipamento na mão do mecânico encurtam a busca pela causa.</li>
+        <li><strong>Leia códigos de falha da telemetria</strong> quando a frota tiver. O alerta chega antes da quebra e a parada vira programada.</li>
+      </ul>
+
+      <h2>Da planilha ao sistema: onde os números nascem</h2>
+      <p>MTBF e MTTR são contas simples. O difícil é ter o dado certo: cada parada em uma ordem de serviço, com equipamento, tipo de manutenção, horário de início e fim, leitura do horímetro e peças usadas. Em planilha isso funciona enquanto há poucos equipamentos e uma pessoa cuidando do arquivo.</p>
+      <p>Quando a frota cresce, o <a href="sistema-de-manutencao-pcm.html">sistema de manutenção e PCM</a> da Lynus registra a OS no celular, inclusive sem rede quando o escopo inclui app Android offline, e calcula MTBF, MTTR e backlog por equipamento. A peça usada baixa do <a href="sistema-de-estoque-e-almoxarifado.html">estoque</a> e o painel mostra os indicadores sem esperar o fim do mês. Se a empresa já usa Power BI, os dados podem ir para lá pelas <a href="integracoes-e-apps.html">integrações</a>.</p>
+
+      <h2>Perguntas frequentes</h2>
+      <div class="faq">
+        <details>
+          <summary>Qual a diferença entre MTBF e MTTR?</summary>
+          <p>O MTBF mede quanto tempo, em média, o equipamento funciona entre uma falha e outra. O MTTR mede quanto tempo, em média, leva para colocar o equipamento de volta em operação depois de uma falha. O primeiro mostra confiabilidade. O segundo mostra a velocidade da manutenção.</p>
+        </details>
+        <details>
+          <summary>Qual é a fórmula do MTBF?</summary>
+          <p>MTBF = tempo total de operação ÷ número de falhas no período. O tempo de operação é o tempo em que o equipamento esteve disponível e funcionando, sem contar as horas paradas em reparo.</p>
+        </details>
+        <details>
+          <summary>Qual é a fórmula do MTTR?</summary>
+          <p>MTTR = tempo total parado em reparo corretivo ÷ número de reparos no período. A empresa precisa definir se conta só o tempo de mão na máquina ou todo o tempo parado, incluindo espera de peça, e manter a mesma regra em todos os meses.</p>
+        </details>
+        <details>
+          <summary>Como calcular a disponibilidade com MTBF e MTTR?</summary>
+          <p>Disponibilidade = MTBF ÷ (MTBF + MTTR). Com MTBF de 120 horas e MTTR de 5 horas, a disponibilidade é 120 ÷ 125 = 96%.</p>
+        </details>
+        <details>
+          <summary>Manutenção preventiva entra no cálculo do MTBF?</summary>
+          <p>Não. O MTBF conta falhas, ou seja, paradas não planejadas. A preventiva programada é tempo planejado e deve ser registrada à parte, para não distorcer o indicador.</p>
+        </details>
+        <details>
+          <summary>Dá para calcular MTBF e MTTR em planilha?</summary>
+          <p>Dá, desde que cada falha esteja registrada em uma ordem de serviço com data e hora de início e fim, equipamento e tipo de manutenção. O problema costuma ser a qualidade do registro, não a conta.</p>
+        </details>
+      </div>
+    </article>
+
+    <div class="cta">
+      <h2>Seus indicadores de manutenção saem da ordem de serviço ou da memória?</h2>
+      <p>O diagnóstico de processos dura uma semana, com valor fechado, e calcula os indicadores da manutenção com os seus próprios dados. A conversa segue no WhatsApp ou por e-mail, direto com o Ricardo.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="index.html#contato">Agendar diagnóstico</a>
+        <a class="btn btn-ghost" href="https://wa.me/5599991754232?text=Ol%C3%A1%2C%20Ricardo.%20Li%20o%20artigo%20sobre%20MTBF%20e%20MTTR%20e%20quero%20entender%20o%20diagn%C3%B3stico.">Falar no WhatsApp</a>
+      </div>
+    </div>
+
+    <p class="related">Veja também: <a href="blog-manutencao-preventiva-pcm.html">corretiva, preventiva e preditiva</a><a href="sistema-de-manutencao-pcm.html">sistema de manutenção e PCM</a><a href="blog-sinais-sair-das-planilhas.html">sinais para sair das planilhas</a></p>
+    <a class="back-blog" href="blog.html">← Ver todos os artigos</a>
+
+    <!-- Comentários: em artigo novo, copie estas duas linhas. data-post = arquivo sem .html -->
+    <section class="comments" data-comments data-post="blog-mtbf-e-mttr" hidden></section>
+    <script src="comments.js" defer></script>
+
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Lynus Tecnologia. CNPJ 68.200.725/0001-67 · <a href="privacidade.html">Privacidade</a></div>
+  </footer>
+</body>
+</html>
