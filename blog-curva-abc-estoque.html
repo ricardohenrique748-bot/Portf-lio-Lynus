@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curva ABC de estoque: o que é, como fazer e exemplo prático — Lynus</title>
+  <meta name="description" content="Curva ABC de estoque passo a passo: como classificar os itens por valor de consumo, exemplo com 10 peças e o que muda na compra e no inventário de cada classe." />
+  <link rel="canonical" href="https://www.lynustech.com.br/blog-curva-abc-estoque.html" />
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+  <link rel="icon" type="image/png" href="/icon-192.png" sizes="192x192" />
+  <link rel="icon" type="image/png" href="/icon-512.png" sizes="512x512" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://www.lynustech.com.br/blog-curva-abc-estoque.html" />
+  <meta property="og:title" content="Curva ABC de estoque: o que é, como fazer e exemplo prático" />
+  <meta property="og:description" content="Curva ABC de estoque passo a passo: como classificar os itens por valor de consumo, exemplo com 10 peças e o que muda na compra e no inventário de cada classe." />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Lynus Tecnologia" />
+  <meta property="og:image" content="https://www.lynustech.com.br/og-image.png" />
+  <meta property="article:published_time" content="2026-12-13" />
+  <meta property="article:modified_time" content="2026-12-13" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Curva ABC de estoque: o que é, como fazer e exemplo prático",
+      "description": "Curva ABC de estoque passo a passo: como classificar os itens por valor de consumo, exemplo com 10 peças e o que muda na compra e no inventário de cada classe.",
+      "datePublished": "2026-12-13",
+      "dateModified": "2026-12-13",
+      "inLanguage": "pt-BR",
+      "author": {
+        "@type": "Person",
+        "name": "Ricardo Henrique Pereira da Luz",
+        "url": "https://www.linkedin.com/in/ricardohenriquepereiradaluz/"
+      },
+      "publisher": {
+        "@id": "https://www.lynustech.com.br/#org"
+      },
+      "image": "https://www.lynustech.com.br/og-image.png",
+      "mainEntityOfPage": "https://www.lynustech.com.br/blog-curva-abc-estoque.html",
+      "keywords": "curva abc estoque, curva abc, como fazer curva abc, curva abc exemplo, curva abc excel, classificação abc, gestão de estoque"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que é a curva ABC de estoque?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É uma forma de classificar os itens do estoque pela importância financeira. Os itens A são poucos e concentram a maior parte do valor consumido. Os itens C são muitos e representam uma parte pequena do valor. Os B ficam no meio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como se calcula a curva ABC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Multiplique a quantidade consumida no período pelo custo unitário de cada item, ordene do maior valor para o menor, calcule a porcentagem de cada item e a porcentagem acumulada, e classifique: até cerca de 80% do valor acumulado é A, até cerca de 95% é B e o resto é C."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais são os percentuais da curva ABC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A referência mais usada é A até 80% do valor acumulado, B de 80% a 95% e C de 95% a 100%. Não é uma regra fixa. Muitas empresas usam 70/90 ou 80/90, e o importante é manter o mesmo critério ao longo do tempo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual a diferença entre curva ABC e XYZ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A curva ABC olha o valor do consumo. A XYZ olha a regularidade da demanda: X tem consumo estável, Y varia e Z é imprevisível. Combinar as duas ajuda a definir estoque de segurança e forma de compra de cada item."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Com que frequência refazer a curva ABC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Uma vez por trimestre funciona para a maioria das empresas. Se o mix de produtos, os preços ou a operação mudam muito, vale refazer todo mês. Em um sistema, a classificação pode ser recalculada automaticamente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dá para fazer a curva ABC no Excel?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dá. Uma coluna com o valor de consumo (quantidade vezes custo), a lista ordenada do maior para o menor, uma coluna de porcentagem e outra de porcentagem acumulada, e uma fórmula SE para atribuir A, B ou C. O cuidado é usar dados de saída confiáveis."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://www.lynustech.com.br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.lynustech.com.br/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Curva ABC de estoque",
+          "item": "https://www.lynustech.com.br/blog-curva-abc-estoque.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="blog.css" />
+  <script src="tracking.js"></script>
+  <script src="i18n.js"></script>
+</head>
+<body>
+  <nav class="nav"><div class="wrap nav-inner"><a class="wordmark" href="index.html" aria-label="Lynus Tech"><div class="logo-mark"><div class="logo-bars" aria-hidden="true"><div class="logo-col"><div class="logo-px" style="animation-delay:0.00s"></div><div class="logo-px logo-px-top" style="animation-delay:0.04s"></div></div><div class="logo-col"><div class="logo-px" style="animation-delay:0.07s"></div><div class="logo-px" style="animation-delay:0.11s"></div><div class="logo-px" style="animation-delay:0.15s"></div><div class="logo-px logo-px-top" style="animation-delay:0.19s"></div></div><div class="logo-col"><div class="logo-px" style="animation-delay:0.14s"></div><div class="logo-px" style="animation-delay:0.18s"></div><div class="logo-px" style="animation-delay:0.22s"></div><div class="logo-px" style="animation-delay:0.26s"></div><div class="logo-px" style="animation-delay:0.30s"></div><div class="logo-px logo-px-top" style="animation-delay:0.34s"></div></div><div class="logo-col"><div class="logo-px" style="animation-delay:0.21s"></div><div class="logo-px" style="animation-delay:0.25s"></div><div class="logo-px" style="animation-delay:0.29s"></div><div class="logo-px" style="animation-delay:0.33s"></div><div class="logo-px logo-px-top" style="animation-delay:0.37s"></div></div><div class="logo-col"><div class="logo-px" style="animation-delay:0.28s"></div><div class="logo-px" style="animation-delay:0.32s"></div><div class="logo-px logo-px-top" style="animation-delay:0.36s"></div></div></div><span class="logo-text">LYNUS</span></div></a><div class="nav-links"><a href="index.html#diagnostico">Diagnóstico</a><a href="index.html#servicos">Serviços</a><a href="index.html#quem-faz">Quem faz</a><a href="index.html#perguntas">Perguntas</a><a href="blog.html" aria-current="page">Blog</a></div><div class="nav-actions"><a class="btn btn-primary btn-sm" href="index.html#contato">Agendar diagnóstico</a></div></div></nav>
+  <script src="logo.js"></script>
+
+
+  
+  <main class="wrap">
+    <nav class="crumbs" aria-label="Trilha"><a href="index.html">Início</a> · <a href="blog.html">Blog</a> · Curva ABC de estoque</nav>
+    <article>
+      <h1>Curva ABC de estoque: o que é, como fazer e exemplo prático</h1>
+      <p class="meta">Estoque · 13 de dezembro de 2026 · Ricardo Henrique Pereira da Luz · Leitura de 9 minutos</p>
+
+<p class="lead">Nem todo item do estoque merece a mesma atenção. A curva ABC separa os poucos itens que concentram o dinheiro dos muitos que valem pouco, para que a empresa saiba onde apertar o controle, onde negociar melhor e onde não perder tempo.</p>
+
+      <p>O texto traz o passo a passo, um exemplo com 10 peças de um almoxarifado de frota, o que fazer com cada classe e os erros que mais distorcem a classificação.</p>
+
+      <h2>O que é a curva ABC de estoque</h2>
+      <p>A curva ABC aplica ao estoque o princípio de Pareto: uma parte pequena dos itens costuma responder pela maior parte do valor. A classificação mais usada é:</p>
+      <ul>
+        <li><strong>Classe A:</strong> poucos itens, cerca de 80% do valor consumido.</li>
+        <li><strong>Classe B:</strong> itens intermediários, cerca de 15% do valor.</li>
+        <li><strong>Classe C:</strong> a maioria dos itens, cerca de 5% do valor.</li>
+      </ul>
+      <p>Os cortes de 80% e 95% são uma referência, não uma lei. Algumas empresas usam 70% e 90%. O que importa é manter o mesmo critério de um período para o outro.</p>
+
+      <h2>Como fazer a curva ABC em 5 passos</h2>
+      <ol>
+        <li><strong>Escolha o período.</strong> Doze meses de consumo é o mais comum. Seis meses servem se a operação mudou recentemente.</li>
+        <li><strong>Calcule o valor de consumo de cada item.</strong> Valor de consumo = quantidade consumida no período × custo unitário.</li>
+        <li><strong>Ordene do maior para o menor valor.</strong></li>
+        <li><strong>Calcule a porcentagem e a porcentagem acumulada.</strong> Divida o valor de cada item pelo total e vá somando de cima para baixo.</li>
+        <li><strong>Classifique.</strong> Itens até 80% do acumulado são A, até 95% são B e o restante é C.</li>
+      </ol>
+
+      <h2>Exemplo prático: 10 peças de um almoxarifado de frota</h2>
+      <p>O consumo de 12 meses de dez itens de um almoxarifado que atende caminhões somou R$ 180.580,00. A tabela já está ordenada pelo valor de consumo.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Item</th><th>Qtd. consumida</th><th>Custo unit. (R$)</th><th>Valor de consumo (R$)</th><th>%</th><th>% acumulado</th><th>Classe</th></tr></thead>
+          <tbody>
+            <tr><td>Pneu 295/80 R22.5</td><td>48</td><td>1.850,00</td><td>88.800,00</td><td>49,2%</td><td>49,2%</td><td>A</td></tr>
+            <tr><td>Óleo 15W40 (balde 20 L)</td><td>90</td><td>410,00</td><td>36.900,00</td><td>20,4%</td><td>69,6%</td><td>A</td></tr>
+            <tr><td>Filtro de óleo do motor</td><td>220</td><td>68,00</td><td>14.960,00</td><td>8,3%</td><td>77,9%</td><td>A</td></tr>
+            <tr><td>Pastilha de freio (jogo)</td><td>60</td><td>240,00</td><td>14.400,00</td><td>8,0%</td><td>85,9%</td><td>B</td></tr>
+            <tr><td>Bateria 150 Ah</td><td>12</td><td>980,00</td><td>11.760,00</td><td>6,5%</td><td>92,4%</td><td>B</td></tr>
+            <tr><td>Graxa (cartucho)</td><td>260</td><td>18,00</td><td>4.680,00</td><td>2,6%</td><td>95,0%</td><td>B</td></tr>
+            <tr><td>Correia do alternador</td><td>40</td><td>95,00</td><td>3.800,00</td><td>2,1%</td><td>97,1%</td><td>C</td></tr>
+            <tr><td>Lâmpada H7</td><td>150</td><td>22,00</td><td>3.300,00</td><td>1,8%</td><td>98,9%</td><td>C</td></tr>
+            <tr><td>Abraçadeira (pacote)</td><td>80</td><td>15,00</td><td>1.200,00</td><td>0,7%</td><td>99,6%</td><td>C</td></tr>
+            <tr><td>Fusível (cartela)</td><td>120</td><td>6,50</td><td>780,00</td><td>0,4%</td><td>100%</td><td>C</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Resultado: a classe A tem 3 itens (30% dos itens) e 77,9% do valor. A classe B tem 3 itens (30%) e 17,1% do valor. A classe C tem 4 itens (40%) e 5,0% do valor. Em um almoxarifado real, com centenas de itens, a concentração costuma ser ainda maior: algo como 10% a 20% dos itens na classe A.</p>
+      <p>Repare que o filtro de óleo, com o maior número de unidades, não é o item mais importante em valor. E o pneu, com 48 unidades, sozinho é quase metade do dinheiro. É exatamente isso que a curva ABC deixa à vista.</p>
+
+      <h2>O que fazer com cada classe</h2>
+      <h3>Classe A: controle apertado</h3>
+      <ul>
+        <li>Revise estoque mínimo e ponto de pedido com frequência.</li>
+        <li>Negocie preço e prazo com mais de um fornecedor.</li>
+        <li>Conte esses itens com mais frequência no inventário rotativo.</li>
+        <li>Exija requisição e baixa no sistema em toda saída.</li>
+      </ul>
+      <h3>Classe B: controle regular</h3>
+      <ul>
+        <li>Revise parâmetros de reposição a cada trimestre.</li>
+        <li>Conte com frequência intermediária.</li>
+      </ul>
+      <h3>Classe C: controle simples</h3>
+      <ul>
+        <li>Compre em lotes maiores para reduzir o número de pedidos.</li>
+        <li>Use reposição simples, como o sistema de duas caixas.</li>
+        <li>Conte com menos frequência.</li>
+      </ul>
+
+      <h2>Curva ABC e inventário rotativo</h2>
+      <p>Uma das aplicações mais úteis da curva ABC é decidir o que contar e quando. Um calendário comum é contar os itens A todo mês, os B a cada trimestre e os C uma vez por semestre. Assim, a equipe gasta o esforço de contagem onde a divergência custa mais. Se o saldo vive diferente da prateleira, vale ler também <a href="blog-estoque-que-nao-bate.html">por que o estoque nunca bate</a>.</p>
+
+      <h2>Curva ABC, XYZ e criticidade</h2>
+      <p>A curva ABC olha só o valor. Ela não diz se a demanda é estável nem se o item para a operação quando falta. Por isso ela costuma ser combinada com outras classificações:</p>
+      <ul>
+        <li><strong>XYZ:</strong> mede a regularidade do consumo. X é estável, Y varia e Z é imprevisível. Um item AX é fácil de planejar. Um item AZ pede atenção redobrada.</li>
+        <li><strong>Criticidade:</strong> uma correia de R$ 95 é classe C, mas se a falta dela para um caminhão, precisa estar na prateleira. Na manutenção, a criticidade do equipamento pesa tanto quanto o valor da peça. O artigo sobre <a href="blog-manutencao-preventiva-pcm.html">manutenção corretiva, preventiva e preditiva</a> mostra como classificar os equipamentos.</li>
+      </ul>
+
+      <h2>Como fazer a curva ABC no Excel</h2>
+      <ol>
+        <li>Exporte o consumo do período com código, descrição, quantidade e custo unitário.</li>
+        <li>Crie a coluna de valor de consumo com a fórmula <code>=quantidade*custo</code>.</li>
+        <li>Ordene a tabela pelo valor de consumo, do maior para o menor.</li>
+        <li>Crie a coluna de porcentagem: valor do item dividido pela soma de todos os valores.</li>
+        <li>Crie a coluna de porcentagem acumulada somando a linha atual com a anterior.</li>
+        <li>Classifique com uma fórmula como <code>=SE(G2&lt;=80%;"A";SE(G2&lt;=95%;"B";"C"))</code>, em que G é a coluna do acumulado.</li>
+      </ol>
+
+      <h2>Erros comuns na curva ABC</h2>
+      <ul>
+        <li><strong>Usar o saldo em estoque em vez do consumo.</strong> A curva de consumo mostra o que gira. A de saldo mostra onde o dinheiro está parado. As duas são úteis, mas respondem perguntas diferentes.</li>
+        <li><strong>Usar dados de saída que não batem com a realidade.</strong> Se as saídas não são lançadas, a curva fica errada desde o início.</li>
+        <li><strong>Fazer uma vez e esquecer.</strong> Preços e consumo mudam. A classificação precisa ser refeita com regularidade.</li>
+        <li><strong>Tratar classe C como item sem importância.</strong> O valor é pequeno, mas a falta pode parar a operação.</li>
+      </ul>
+
+      <h2>Quando sair da planilha</h2>
+      <p>A planilha resolve a primeira curva. O trabalho fica pesado quando o número de itens cresce, o consumo precisa vir de várias fontes e a classificação tem de ser refeita todo mês. Um <a href="sistema-de-estoque-e-almoxarifado.html">sistema de estoque e almoxarifado</a> calcula a curva ABC a partir das saídas registradas, sugere o ponto de pedido de cada classe e alimenta as <a href="sistema-de-compras.html">compras</a> com o que precisa ser reposto.</p>
+
+      <h2>Perguntas frequentes</h2>
+      <div class="faq">
+        <details>
+          <summary>O que é a curva ABC de estoque?</summary>
+          <p>É uma forma de classificar os itens do estoque pela importância financeira. Os itens A são poucos e concentram a maior parte do valor consumido. Os itens C são muitos e representam uma parte pequena do valor. Os B ficam no meio.</p>
+        </details>
+        <details>
+          <summary>Como se calcula a curva ABC?</summary>
+          <p>Multiplique a quantidade consumida no período pelo custo unitário de cada item, ordene do maior valor para o menor, calcule a porcentagem de cada item e a porcentagem acumulada, e classifique: até cerca de 80% do valor acumulado é A, até cerca de 95% é B e o resto é C.</p>
+        </details>
+        <details>
+          <summary>Quais são os percentuais da curva ABC?</summary>
+          <p>A referência mais usada é A até 80% do valor acumulado, B de 80% a 95% e C de 95% a 100%. Não é uma regra fixa. Muitas empresas usam 70/90 ou 80/90, e o importante é manter o mesmo critério ao longo do tempo.</p>
+        </details>
+        <details>
+          <summary>Qual a diferença entre curva ABC e XYZ?</summary>
+          <p>A curva ABC olha o valor do consumo. A XYZ olha a regularidade da demanda: X tem consumo estável, Y varia e Z é imprevisível. Combinar as duas ajuda a definir estoque de segurança e forma de compra de cada item.</p>
+        </details>
+        <details>
+          <summary>Com que frequência refazer a curva ABC?</summary>
+          <p>Uma vez por trimestre funciona para a maioria das empresas. Se o mix de produtos, os preços ou a operação mudam muito, vale refazer todo mês. Em um sistema, a classificação pode ser recalculada automaticamente.</p>
+        </details>
+        <details>
+          <summary>Dá para fazer a curva ABC no Excel?</summary>
+          <p>Dá. Uma coluna com o valor de consumo (quantidade vezes custo), a lista ordenada do maior para o menor, uma coluna de porcentagem e outra de porcentagem acumulada, e uma fórmula SE para atribuir A, B ou C. O cuidado é usar dados de saída confiáveis.</p>
+        </details>
+      </div>
+    </article>
+
+    <div class="cta">
+      <h2>Seu estoque sabe quais itens merecem mais atenção?</h2>
+      <p>O diagnóstico de processos dura uma semana, com valor fechado, e monta a curva ABC e os indicadores de estoque com os seus próprios dados. A conversa segue no WhatsApp ou por e-mail, direto com o Ricardo.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="index.html#contato">Agendar diagnóstico</a>
+        <a class="btn btn-ghost" href="https://wa.me/5599991754232?text=Ol%C3%A1%2C%20Ricardo.%20Li%20o%20artigo%20sobre%20curva%20ABC%20de%20estoque%20e%20quero%20entender%20o%20diagn%C3%B3stico.">Falar no WhatsApp</a>
+      </div>
+    </div>
+
+    <p class="related">Veja também: <a href="blog-estoque-que-nao-bate.html">por que o estoque não bate</a><a href="sistema-de-estoque-e-almoxarifado.html">sistema de estoque e almoxarifado</a><a href="blog-mtbf-e-mttr.html">MTBF e MTTR</a></p>
+    <a class="back-blog" href="blog.html">← Ver todos os artigos</a>
+
+    <!-- Comentários: em artigo novo, copie estas duas linhas. data-post = arquivo sem .html -->
+    <section class="comments" data-comments data-post="blog-curva-abc-estoque" hidden></section>
+    <script src="comments.js" defer></script>
+
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Lynus Tecnologia. CNPJ 68.200.725/0001-67 · <a href="privacidade.html">Privacidade</a></div>
+  </footer>
+</body>
+</html>
