@@ -58,7 +58,8 @@
 
   /* ---- Eventos de conversão ----
      lead    → formulário de contato enviado (Meta: Lead · Google: generate_lead)
-     contact → clique em link de WhatsApp ou e-mail (Meta: Contact · Google: contact) */
+     contact → clique em link de WhatsApp ou e-mail (Meta: Contact · Google: contact)
+               parâmetros: method (whatsapp|email), link_url, link_domain, link_text */
   window.lynusTrack = function (kind, params) {
     params = params || {};
     var meta = kind === "lead" ? "Lead" : "Contact";
@@ -72,7 +73,18 @@
     var link = e.target.closest && e.target.closest("a[href]");
     if (!link) return;
     var href = link.getAttribute("href") || "";
-    if (href.indexOf("wa.me/") !== -1) window.lynusTrack("contact", { method: "whatsapp" });
-    else if (href.indexOf("mailto:") === 0) window.lynusTrack("contact", { method: "email" });
+    var method = href.indexOf("wa.me/") !== -1 ? "whatsapp"
+               : href.indexOf("mailto:") === 0 ? "email" : "";
+    if (!method) return;
+    /* link_url, link_domain e link_text são dimensões que o GA4 já mostra
+       sem configuração: dá para separar WhatsApp de e-mail e saber qual botão
+       foi clicado. A URL vai sem o texto da mensagem (?text= / ?subject=). */
+    var text = (link.textContent || "").replace(/\s+/g, " ").trim().slice(0, 100);
+    window.lynusTrack("contact", {
+      method: method,
+      link_url: href.split("?")[0],
+      link_domain: method === "whatsapp" ? "wa.me" : "mailto",
+      link_text: text
+    });
   }, true);
 })();
