@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>O que é PCM na manutenção e o que faz um analista de PCM — Lynus</title>
+  <meta name="description" content="O que é PCM (Planejamento e Controle da Manutenção), para que serve, a rotina do analista de PCM, os indicadores que ele acompanha e como implantar do zero." />
+  <link rel="canonical" href="https://www.lynustech.com.br/blog-o-que-e-pcm.html" />
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+  <link rel="icon" type="image/png" href="/icon-192.png" sizes="192x192" />
+  <link rel="icon" type="image/png" href="/icon-512.png" sizes="512x512" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://www.lynustech.com.br/blog-o-que-e-pcm.html" />
+  <meta property="og:title" content="O que é PCM na manutenção e o que faz um analista de PCM" />
+  <meta property="og:description" content="O que é PCM (Planejamento e Controle da Manutenção), para que serve, a rotina do analista de PCM, os indicadores que ele acompanha e como implantar do zero." />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Lynus Tecnologia" />
+  <meta property="og:image" content="https://www.lynustech.com.br/og-image.png" />
+  <meta property="article:published_time" content="2026-12-14" />
+  <meta property="article:modified_time" content="2026-12-14" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "O que é PCM na manutenção e o que faz um analista de PCM",
+      "description": "O que é PCM (Planejamento e Controle da Manutenção), para que serve, a rotina do analista de PCM, os indicadores que ele acompanha e como implantar do zero.",
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "inLanguage": "pt-BR",
+      "author": {
+        "@type": "Person",
+        "name": "Ricardo Henrique Pereira da Luz",
+        "url": "https://www.linkedin.com/in/ricardohenriquepereiradaluz/"
+      },
+      "publisher": {
+        "@id": "https://www.lynustech.com.br/#org"
+      },
+      "image": "https://www.lynustech.com.br/og-image.png",
+      "mainEntityOfPage": "https://www.lynustech.com.br/blog-o-que-e-pcm.html",
+      "keywords": "o que é pcm, pcm manutenção, manutenção pcm, planejamento e controle da manutenção, analista de pcm, o que faz um analista de pcm, backlog de manutenção, indicadores de manutenção"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que significa PCM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PCM significa Planejamento e Controle da Manutenção. É a área ou o processo que decide o que a manutenção vai fazer, quando, com quais peças e quais pessoas, e depois acompanha se foi feito e com que resultado."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que faz um analista de PCM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O analista de PCM monta e revisa os planos de manutenção, abre e programa as ordens de serviço, confere se peças e mão de obra estão disponíveis, fecha as ordens com os dados corretos e calcula os indicadores, como MTBF, MTTR, backlog e cumprimento do plano."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual a diferença entre planejamento e programação da manutenção?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Planejar é definir o que precisa ser feito em cada serviço: tarefas, peças, ferramentas, horas e cuidados de segurança. Programar é decidir quando o serviço será feito e por quem, encaixando as ordens planejadas na agenda da equipe e na janela que a operação libera."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais são os principais indicadores do PCM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Os mais usados são MTBF (tempo médio entre falhas), MTTR (tempo médio de reparo), disponibilidade, backlog, cumprimento do plano preventivo, proporção entre corretiva e preventiva e custo de manutenção por hora, quilômetro ou unidade produzida."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como calcular o backlog de manutenção?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Backlog em dias = horas-homem das ordens de serviço pendentes ÷ horas-homem disponíveis por dia. Com 180 horas pendentes e 4 mecânicos de 8 horas por dia, o backlog é de 180 ÷ 32, cerca de 5,6 dias de trabalho."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dá para fazer PCM em planilha?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dá para começar em planilha, com cadastro de equipamentos, plano preventivo e registro das ordens de serviço. Quando a quantidade de equipamentos e de ordens cresce, fica difícil manter o histórico, os vencimentos por horímetro e a ligação com o estoque, e um sistema passa a valer o custo."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://www.lynustech.com.br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.lynustech.com.br/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "O que é PCM",
+          "item": "https://www.lynustech.com.br/blog-o-que-e-pcm.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="blog.css" />
+  <script src="tracking.js"></script>
+  <script src="i18n.js"></script>
+</head>
+<body>
+  <nav class="nav"><div class="wrap nav-inner"><a class="wordmark" href="index.html" aria-label="Lynus Tech"><div class="logo-mark"><div class="logo-bars" aria-hidden="true"><div class="logo-col"><div class="logo-px" style="animation-delay:0.00s"></div><div class="logo-px logo-px-top" style="animation-delay:0.04s"></div></div><div class="logo-col"><div class="logo-px" style="animation-delay:0.07s"></div><div class="logo-px" style="animation-delay:0.11s"></div><div class="logo-px" style="animation-delay:0.15s"></div><div class="logo-px logo-px-top" style="animation-delay:0.19s"></div></div><div class="logo-col"><div class="logo-px" style="animation-delay:0.14s"></div><div class="logo-px" style="animation-delay:0.18s"></div><div class="logo-px" style="animation-delay:0.22s"></div><div class="logo-px" style="animation-delay:0.26s"></div><div class="logo-px" style="animation-delay:0.30s"></div><div class="logo-px logo-px-top" style="animation-delay:0.34s"></div></div><div class="logo-col"><div class="logo-px" style="animation-delay:0.21s"></div><div class="logo-px" style="animation-delay:0.25s"></div><div class="logo-px" style="animation-delay:0.29s"></div><div class="logo-px" style="animation-delay:0.33s"></div><div class="logo-px logo-px-top" style="animation-delay:0.37s"></div></div><div class="logo-col"><div class="logo-px" style="animation-delay:0.28s"></div><div class="logo-px" style="animation-delay:0.32s"></div><div class="logo-px logo-px-top" style="animation-delay:0.36s"></div></div></div><span class="logo-text">LYNUS</span></div></a><div class="nav-links"><a href="index.html#diagnostico">Diagnóstico</a><a href="index.html#servicos">Serviços</a><a href="index.html#quem-faz">Quem faz</a><a href="index.html#perguntas">Perguntas</a><a href="blog.html" aria-current="page">Blog</a></div><div class="nav-actions"><a class="btn btn-primary btn-sm" href="index.html#contato">Agendar diagnóstico</a></div></div></nav>
+  <script src="logo.js"></script>
+
+
+  
+  <main class="wrap">
+    <nav class="crumbs" aria-label="Trilha"><a href="index.html">Início</a> · <a href="blog.html">Blog</a> · O que é PCM</nav>
+    <article>
+      <h1>O que é PCM na manutenção e o que faz um analista de PCM</h1>
+      <p class="meta">Manutenção e PCM · 14 de dezembro de 2026 · Ricardo Henrique Pereira da Luz · Leitura de 9 minutos</p>
+
+<p class="lead">PCM é a sigla de Planejamento e Controle da Manutenção. É a área que decide o que a manutenção vai fazer, quando, com quais peças e com quais pessoas, e depois confere se foi feito e com que resultado. Sem PCM, a oficina trabalha pela próxima quebra. Com PCM, trabalha por um plano.</p>
+
+      <p>O texto explica para que serve o PCM, a diferença entre planejar, programar e controlar, a rotina do analista de PCM, os indicadores que ele acompanha e um passo a passo para implantar o processo do zero. Vale para frota, máquinas de linha amarela, indústria e instalações.</p>
+
+      <h2>O que é PCM na manutenção</h2>
+      <p>O PCM é o "cérebro" administrativo da manutenção. Enquanto o mecânico e o eletricista executam o serviço, o PCM cuida de tudo o que vem antes e depois da execução:</p>
+      <ul>
+        <li><strong>Antes:</strong> quais equipamentos existem, qual é o plano de cada um, o que vence nesta semana, quais peças precisam estar no almoxarifado e quanto tempo cada serviço leva.</li>
+        <li><strong>Depois:</strong> o que foi feito, quanto tempo a máquina ficou parada, quanto custou, qual foi a causa da falha e o que precisa mudar no plano.</li>
+      </ul>
+      <p>Em empresa pequena, o PCM costuma ser uma pessoa só, às vezes o próprio encarregado da oficina. Em operação maior, vira um setor com planejadores, programadores e analistas. O tamanho muda, a função é a mesma.</p>
+
+      <h2>Para que serve o PCM</h2>
+      <ul>
+        <li><strong>Trocar parada de surpresa por parada programada.</strong> A <a href="blog-manutencao-preventiva-pcm.html">manutenção preventiva e a preditiva</a> só acontecem se alguém controla o que vence e reserva a janela com a operação.</li>
+        <li><strong>Usar melhor a equipe.</strong> Mecânico esperando peça ou procurando o equipamento é hora paga sem serviço feito. Ordem de serviço planejada chega com peça separada e tarefa clara.</li>
+        <li><strong>Segurar o custo.</strong> Conserto de emergência sai mais caro: frete urgente, peça comprada sem cotação, hora extra e, muitas vezes, um dano maior do que a falha original.</li>
+        <li><strong>Ter histórico para decidir.</strong> Reformar, trocar ou vender um equipamento é uma decisão de custo. Sem histórico de falhas e gastos por máquina, ela é tomada no achismo.</li>
+      </ul>
+
+      <h2>Planejamento, programação e controle: as três partes do PCM</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Etapa</th><th>Pergunta que responde</th><th>Exemplo</th></tr></thead>
+          <tbody>
+            <tr><td>Planejamento</td><td>O que fazer e com quê?</td><td>Revisão de 500 horas da escavadeira: 14 tarefas, kit de filtros, 6 horas de mecânico</td></tr>
+            <tr><td>Programação</td><td>Quando e por quem?</td><td>Quinta-feira, das 7h às 13h, mecânico João, com a máquina liberada pela obra</td></tr>
+            <tr><td>Controle</td><td>Foi feito? Funcionou?</td><td>OS fechada em 7 horas, horímetro lançado, filtro de combustível com contaminação anotada</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>A confusão mais comum é entre planejar e programar. Planejar é preparar o serviço. Programar é colocar o serviço preparado na agenda. Uma ordem de serviço só deveria entrar na programação depois de planejada, com peça disponível e tempo estimado.</p>
+
+      <h2>O que faz um analista de PCM</h2>
+      <p>A rotina varia com o tamanho da empresa, mas costuma seguir três ritmos.</p>
+
+      <h3>Todo dia</h3>
+      <ul>
+        <li>Recebe as solicitações de serviço da operação e transforma em ordens de serviço.</li>
+        <li>Confere as ordens fechadas no dia anterior: tempos, horímetro, peças, causa da falha.</li>
+        <li>Acompanha os equipamentos parados e o que cada um está esperando.</li>
+        <li>Atualiza horímetro e hodômetro para saber quais preventivas estão vencendo.</li>
+      </ul>
+
+      <h3>Toda semana</h3>
+      <ul>
+        <li>Monta a programação da semana seguinte com o backlog planejado.</li>
+        <li>Negocia com a operação as janelas de parada para preventiva.</li>
+        <li>Confere com o almoxarifado e com compras as peças das ordens programadas.</li>
+        <li>Mede quanto da programação da semana anterior foi cumprido e por que o resto ficou para trás.</li>
+      </ul>
+
+      <h3>Todo mês</h3>
+      <ul>
+        <li>Fecha os indicadores e apresenta para a gestão.</li>
+        <li>Revisa os planos de manutenção pelo histórico de falhas.</li>
+        <li>Aponta os equipamentos que mais param e mais custam, e propõe ação para cada um.</li>
+      </ul>
+      <p>Na prática, o analista de PCM é quem transforma o que aconteceu na oficina em informação. Para isso, precisa conhecer os equipamentos, saber planilha ou Power BI e conversar bem com operação, oficina, almoxarifado e compras.</p>
+
+      <h2>Indicadores que o PCM acompanha</h2>
+      <ul>
+        <li><strong>MTBF e MTTR:</strong> tempo médio entre falhas e tempo médio de reparo. O cálculo, com exemplo, está no artigo sobre <a href="blog-mtbf-e-mttr.html">MTBF e MTTR</a>.</li>
+        <li><strong>Disponibilidade:</strong> porcentagem do tempo em que o equipamento esteve pronto para trabalhar.</li>
+        <li><strong>Backlog:</strong> quanto trabalho de manutenção está pendente, medido em dias de equipe.</li>
+        <li><strong>Cumprimento do plano preventivo:</strong> preventivas feitas no prazo ÷ preventivas programadas × 100.</li>
+        <li><strong>Corretiva × preventiva:</strong> quanto das horas da equipe foi para conserto não planejado. Se a corretiva domina, o plano não está funcionando.</li>
+        <li><strong>Custo de manutenção:</strong> por equipamento e por hora trabalhada, quilômetro rodado ou unidade produzida, para comparar máquinas parecidas.</li>
+      </ul>
+
+      <h3>Como calcular o backlog</h3>
+      <p><strong>Backlog (dias) = horas-homem das ordens pendentes ÷ horas-homem disponíveis por dia</strong></p>
+      <p>Uma oficina tem 12 ordens de serviço abertas, que somam 180 horas-homem estimadas. A equipe tem 4 mecânicos de 8 horas por dia, ou 32 horas-homem por dia. O backlog é 180 ÷ 32, cerca de 5,6 dias de trabalho.</p>
+      <p>O número isolado diz pouco. O que importa é a tendência. Backlog que sobe mês após mês indica equipe curta ou muita corretiva. Backlog perto de zero pode indicar equipe ociosa ou serviço que não está sendo registrado. Cada empresa define a faixa que considera saudável para a própria operação.</p>
+
+      <h2>Como implantar o PCM do zero</h2>
+      <ol>
+        <li><strong>Cadastre os equipamentos.</strong> Cada máquina com código (tag), modelo, ano, local e medidor de uso (horímetro ou hodômetro).</li>
+        <li><strong>Classifique a criticidade.</strong> Quais equipamentos param a operação se quebrarem? Eles recebem plano e peças primeiro.</li>
+        <li><strong>Monte o plano preventivo.</strong> Comece pelo manual do fabricante e ajuste pelo histórico. Defina o gatilho de cada tarefa: horas, quilômetros ou data.</li>
+        <li><strong>Tudo vira ordem de serviço.</strong> Corretiva, preventiva, inspeção e reforma. Sem OS, o serviço não existe para os indicadores.</li>
+        <li><strong>Feche a OS com os dados certos.</strong> Início e fim, tipo de manutenção, horímetro, peças usadas e causa da falha. Esse é o passo que mais falha e o que mais importa.</li>
+        <li><strong>Programe a semana.</strong> Uma reunião curta com operação e oficina para fechar a agenda da semana seguinte.</li>
+        <li><strong>Meça e revise.</strong> Comece com três indicadores, como disponibilidade, backlog e cumprimento do plano. Acrescente outros quando os dados estiverem confiáveis.</li>
+      </ol>
+
+      <h2>Erros comuns ao montar o PCM</h2>
+      <h3>Começar pelo sistema e não pelo processo</h3>
+      <p>Um software não cria disciplina. Se a OS não é aberta para todo serviço, o sistema só vai mostrar mais rápido que faltam dados.</p>
+
+      <h3>Plano preventivo copiado e nunca revisado</h3>
+      <p>O manual é o ponto de partida. Se a mesma falha aparece antes do intervalo da preventiva, o plano precisa mudar. Se a troca acontece com o componente ainda bom, também.</p>
+
+      <h3>PCM isolado do almoxarifado</h3>
+      <p>Preventiva programada sem peça no estoque vira preventiva adiada. O PCM precisa avisar compras com antecedência, e o estoque das peças críticas precisa de ponto de pedido. A <a href="blog-curva-abc-estoque.html">curva ABC de estoque</a> ajuda a escolher onde concentrar esse controle.</p>
+
+      <h3>Indicador que ninguém usa</h3>
+      <p>Relatório que é apresentado e esquecido não muda nada. Cada indicador fora da meta precisa sair da reunião com uma ação, um dono e um prazo.</p>
+
+      <h2>Da planilha ao sistema</h2>
+      <p>Um PCM pode começar em planilha, com cadastro, plano e registro das ordens. O limite aparece quando os equipamentos passam de algumas dezenas: os vencimentos por horímetro se perdem, o histórico fica espalhado em arquivos e ninguém sabe se a peça da preventiva de quinta-feira está no almoxarifado.</p>
+      <p>O <a href="sistema-de-manutencao-pcm.html">sistema de manutenção e PCM</a> da Lynus registra a ordem de serviço, inclusive no celular quando o projeto inclui app, avisa as preventivas pelo horímetro, quilômetro ou data e calcula MTBF, MTTR e backlog por equipamento. A peça usada baixa do <a href="sistema-de-estoque-e-almoxarifado.html">estoque</a>, e os dados podem seguir para o Power BI pelas <a href="integracoes-e-apps.html">integrações</a>, para o analista de PCM gastar o tempo analisando, e não montando planilha.</p>
+
+      <h2>Perguntas frequentes</h2>
+      <div class="faq">
+        <details>
+          <summary>O que significa PCM?</summary>
+          <p>PCM significa Planejamento e Controle da Manutenção. É a área ou o processo que decide o que a manutenção vai fazer, quando, com quais peças e quais pessoas, e depois acompanha se foi feito e com que resultado.</p>
+        </details>
+        <details>
+          <summary>O que faz um analista de PCM?</summary>
+          <p>O analista de PCM monta e revisa os planos de manutenção, abre e programa as ordens de serviço, confere se peças e mão de obra estão disponíveis, fecha as ordens com os dados corretos e calcula os indicadores, como MTBF, MTTR, backlog e cumprimento do plano.</p>
+        </details>
+        <details>
+          <summary>Qual a diferença entre planejamento e programação da manutenção?</summary>
+          <p>Planejar é definir o que precisa ser feito em cada serviço: tarefas, peças, ferramentas, horas e cuidados de segurança. Programar é decidir quando o serviço será feito e por quem, encaixando as ordens planejadas na agenda da equipe e na janela que a operação libera.</p>
+        </details>
+        <details>
+          <summary>Quais são os principais indicadores do PCM?</summary>
+          <p>Os mais usados são MTBF (tempo médio entre falhas), MTTR (tempo médio de reparo), disponibilidade, backlog, cumprimento do plano preventivo, proporção entre corretiva e preventiva e custo de manutenção por hora, quilômetro ou unidade produzida.</p>
+        </details>
+        <details>
+          <summary>Como calcular o backlog de manutenção?</summary>
+          <p>Backlog em dias = horas-homem das ordens de serviço pendentes ÷ horas-homem disponíveis por dia. Com 180 horas pendentes e 4 mecânicos de 8 horas por dia, o backlog é de 180 ÷ 32, cerca de 5,6 dias de trabalho.</p>
+        </details>
+        <details>
+          <summary>Dá para fazer PCM em planilha?</summary>
+          <p>Dá para começar em planilha, com cadastro de equipamentos, plano preventivo e registro das ordens de serviço. Quando a quantidade de equipamentos e de ordens cresce, fica difícil manter o histórico, os vencimentos por horímetro e a ligação com o estoque, e um sistema passa a valer o custo.</p>
+        </details>
+      </div>
+    </article>
+
+    <div class="cta">
+      <h2>Sua manutenção trabalha pelo plano ou pela próxima quebra?</h2>
+      <p>O diagnóstico de processos dura uma semana, com valor fechado, e mostra onde o PCM da sua empresa perde horas, do cadastro de equipamentos aos indicadores. A conversa segue no WhatsApp ou por e-mail, direto com o Ricardo.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="index.html#contato">Agendar diagnóstico</a>
+        <a class="btn btn-ghost" href="https://wa.me/5599991754232?text=Ol%C3%A1%2C%20Ricardo.%20Li%20o%20artigo%20sobre%20o%20que%20%C3%A9%20PCM%20e%20quero%20entender%20o%20diagn%C3%B3stico.">Falar no WhatsApp</a>
+        <a class="btn btn-ghost" href="mailto:ricardoluz@lynustech.com.br?subject=Diagn%C3%B3stico%20de%20processos%20%E2%80%94%20Lynus&amp;body=Ol%C3%A1%2C%20Ricardo.%20Li%20o%20artigo%20sobre%20o%20que%20%C3%A9%20PCM%20e%20quero%20entender%20o%20diagn%C3%B3stico.">Falar por e-mail</a>
+      </div>
+    </div>
+
+    <p class="related">Veja também: <a href="blog-mtbf-e-mttr.html">MTBF e MTTR</a><a href="blog-manutencao-preventiva-pcm.html">corretiva, preventiva e preditiva</a><a href="sistema-de-manutencao-pcm.html">sistema de manutenção e PCM</a></p>
+    <a class="back-blog" href="blog.html">← Ver todos os artigos</a>
+
+    <!-- Comentários: em artigo novo, copie estas duas linhas. data-post = arquivo sem .html -->
+    <section class="comments" data-comments data-post="blog-o-que-e-pcm" hidden></section>
+    <script src="comments.js" defer></script>
+
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Lynus Tecnologia. CNPJ 68.200.725/0001-67 · <a href="privacidade.html">Privacidade</a></div>
+  </footer>
+</body>
+</html>
