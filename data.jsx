@@ -48,15 +48,15 @@ const SO_EMAIL = typeof window !== "undefined" && (window.LYNUS_LANG || "pt") !=
 const EMAIL = "ricardoluz@lynustech.com.br";
 
 const HERO = {
-  title: ["Sistemas sob medida", "feitos por quem já", "viveu a operação."],
+  title: ["Sistema de gestão", "feito por quem já", "viveu a operação."],
   titleAccentLine: 2,
-  sub: "A Lynus cria sistemas web e apps sob medida para empresas de qualquer segmento. Compras, estoque, RH, financeiro, manutenção e PCM conectados num só lugar, no lugar de planilhas que não conversam.",
+  sub: "A Lynus cria sistema de gestão sob medida para empresas de qualquer porte, inclusive as menores. Compras, estoque, RH, financeiro e manutenção no lugar de planilhas que não conversam.",
   ctaPrimary: "Agendar diagnóstico",
   ctaSecondary: "Falar no WhatsApp",
   whatsapp: waLink("Olá, Ricardo. Vi o site da Lynus e quero entender o diagnóstico de processos."),
   ctaEmail: "Enviar e-mail",
   email: "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Diagnóstico de processos — Lynus"),
-  note: "Atendimento em todo o Brasil, 100% remoto quando você preferir.",
+  note: "São José do Rio Preto, SP. Atendimento online em todo o Brasil.",
 };
 
 const FEATURES = {
@@ -102,27 +102,27 @@ const DIAGNOSTICO = {
 
 const SOLUCOES = {
   eyebrow: "Serviços",
-  title: "Módulos que conversam entre si",
-  sub: "Você começa pelo módulo que mais dói e adiciona os outros depois. Cada novo módulo já nasce ligado aos anteriores, sem redigitar nada.",
+  title: "Sistema de gestão por módulos",
+  sub: "Sistema de gestão empresarial para pequenas empresas e para operações maiores. Você começa pelo módulo que mais dói e liga o próximo sem redigitar.",
   items: [
-    { id: "compras", title: "Compras e suprimentos", icon: "cart", href: "sistema-de-compras.html",
+    { id: "compras", title: "Compras para empresas", icon: "cart", href: "sistema-de-compras.html",
       desc: "Da requisição ao pedido, com histórico de fornecedor e aprovação registrada.",
       itens: ["Requisição, cotação e comparativo", "Aprovação por alçada", "Pedido de compra e recebimento"] },
-    { id: "estoque", title: "Estoque e almoxarifado", icon: "box", href: "sistema-de-estoque-e-almoxarifado.html",
+    { id: "estoque", title: "Controle de estoque", icon: "box", href: "sistema-de-estoque-e-almoxarifado.html",
       desc: "Saldo confiável, com cada saída ligada a quem retirou e para onde foi.",
       itens: ["Entradas, saídas e transferências", "Inventário e ponto de pedido", "Consumo por centro de custo"] },
     { id: "rh", title: "RH e departamento pessoal", icon: "users", href: "sistema-de-rh.html",
       desc: "Cadastro e rotinas dos colaboradores, com alerta antes de vencer.",
       itens: ["Admissão e documentos", "Férias, ASO e treinamentos", "Controle de entrega de EPI"] },
-    { id: "pdv", title: "PDV e frente de caixa", icon: "receipt", href: "sistema-pdv.html",
-      desc: "Venda rápida no balcão, com estoque e financeiro atualizados na hora.",
+    { id: "pdv", title: "Sistema PDV para loja", icon: "receipt", href: "sistema-pdv.html",
+      desc: "Frente de caixa no balcão, com estoque e financeiro atualizados na hora.",
       itens: ["Frente de caixa com atalhos e leitor de código", "Vendas, orçamentos e clientes com crédito", "Estoque, contas a pagar e a receber e DRE"] },
     { id: "oficina", title: "Gestão de oficina mecânica", icon: "car", href: "sistema-para-oficina-mecanica.html",
       desc: "Do check-in do veículo à nota fiscal de serviço, sem papel perdido.",
       itens: ["Check-in, checklist de inspeção e fotos", "OS com orçamento, assinatura e WhatsApp", "Peças, vendas, caixa e NFS-e"] },
     { id: "paineis", title: "Painéis, apps e integrações", icon: "plug", href: "integracoes-e-apps.html",
       desc: "A informação lançada no campo e vista pela gestão, sem esperar o fim do mês.",
-      itens: ["Painéis de indicadores dentro do próprio sistema", "Apps Android que funcionam offline", "Integração com ERP, telemetria e planilhas"] },
+      itens: ["Painéis de indicadores dentro do próprio sistema", "Aplicativo sob medida, offline", "Integração com ERP, telemetria e planilhas"] },
   ],
 };
 
@@ -156,7 +156,7 @@ const FAQ = {
     { q: "Como ficam a segurança e a LGPD?",
       a: "Os dados ficam sob contrato de confidencialidade, com acesso restrito por perfil. Informações pessoais de colaboradores são tratadas conforme a LGPD." },
     { q: "Como funciona o atendimento a distância?",
-      a: "Atendemos empresas de todo o Brasil. Levantamento, reuniões, entregas e treinamento acontecem por videochamada, e o sistema roda na nuvem, acessível de qualquer unidade. Quando o projeto exige, fazemos visita presencial à operação." },
+      a: "Atendemos empresas de todo o Brasil a partir de São José do Rio Preto. Levantamento, reuniões, entregas e treinamento acontecem por videochamada, e o sistema roda na nuvem, acessível de qualquer unidade. Quando o projeto exige, fazemos visita presencial à operação." },
   ],
 };
 
@@ -173,7 +173,7 @@ const CONTATO = {
 };
 
 const FOOTER = {
-  tagline: "Sistemas de gestão para empresas de operação.",
+  tagline: "Sistema de gestão sob medida para empresas de operação.",
   cols: [
     { h: "Site", items: [
       { label: "Diagnóstico", href: "#diagnostico" },
@@ -184,16 +184,16 @@ const FOOTER = {
       { label: "Privacidade", href: "privacidade.html" },
     ] },
     { h: "Soluções", items: [
-      { label: "Sistemas sob medida", href: "desenvolvimento-de-sistemas-sob-medida.html" },
+      { label: "Software sob medida", href: "desenvolvimento-de-sistemas-sob-medida.html" },
       { label: "Diagnóstico de processos", href: "diagnostico-de-processos.html" },
-      { label: "Compras", href: "sistema-de-compras.html" },
-      { label: "Estoque", href: "sistema-de-estoque-e-almoxarifado.html" },
-      { label: "Manutenção e PCM", href: "sistema-de-manutencao-pcm.html" },
+      { label: "Compras para empresas", href: "sistema-de-compras.html" },
+      { label: "Controle de estoque", href: "sistema-de-estoque-e-almoxarifado.html" },
+      { label: "Gestão de manutenção", href: "sistema-de-manutencao-pcm.html" },
       { label: "RH", href: "sistema-de-rh.html" },
       { label: "Financeiro", href: "sistema-financeiro.html" },
-      { label: "PDV", href: "sistema-pdv.html" },
+      { label: "Sistema PDV", href: "sistema-pdv.html" },
       { label: "Oficina", href: "sistema-para-oficina-mecanica.html" },
-      { label: "Integrações e apps", href: "integracoes-e-apps.html" },
+      { label: "Aplicativo sob medida", href: "integracoes-e-apps.html" },
     ] },
     { h: "Contato", items: [
       ...(SO_EMAIL ? [] : [{ label: "WhatsApp", href: waLink("Olá, Ricardo. Vi o site da Lynus."), external: true }]),

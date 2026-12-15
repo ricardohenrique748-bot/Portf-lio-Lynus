@@ -620,7 +620,7 @@ function Sobre() {
             {/* Ricardo */}
             <div className="sobre-founder">
               <div className="sobre-founder-avatar">
-                <img src={SOBRE.founder.photo} alt="Ricardo Henrique, fundador da Lynus Tecnologia"
+                <img src={SOBRE.founder.photo} alt="Ricardo Henrique, fundador da Lynus Tecnologia em São José do Rio Preto"
                   width="480" height="720" sizes="52px" loading="lazy" decoding="async" />
               </div>
               <div>
