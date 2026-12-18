@@ -1,17 +1,31 @@
 {
   "redirects": [
     {
-      "source": "/:path*",
-      "has": [{ "type": "host", "value": "lynustech.com.br" }],
-      "destination": "https://www.lynustech.com.br/:path*",
+      "source": "/manutencao.html",
+      "destination": "https://www.lynustech.com.br/pcm.html",
       "permanent": true
     },
-    { "source": "/manutencao.html", "destination": "/pcm.html", "permanent": true }
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "lynustech.com.br"
+        }
+      ],
+      "destination": "https://www.lynustech.com.br/:path*",
+      "permanent": true
+    }
   ],
   "headers": [
     {
       "source": "/:demo(pcm|compras|estoque|rh|financeiro|pdv|oficina|crm|faturamento|fintech|fundflow).html",
-      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }]
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
     }
   ]
 }
