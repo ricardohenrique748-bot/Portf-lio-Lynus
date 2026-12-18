@@ -29,17 +29,71 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Blog",
-    "name": "Blog de gestão para empresas",
-    "url": "https://www.lynustech.com.br/blog.html",
-    "inLanguage": "pt-BR",
-    "description": "Artigos sobre compras, estoque, manutenção, PCM, RH e financeiro para quem quer sair das planilhas. Escritos por quem opera e desenvolve sistemas no Brasil.",
-    "publisher": { "@id": "https://www.lynustech.com.br/#org" }
+    "@graph": [
+      {
+        "@type": "Blog",
+        "name": "Blog de gestão para empresas",
+        "url": "https://www.lynustech.com.br/blog.html",
+        "inLanguage": "pt-BR",
+        "description": "Artigos sobre compras, estoque, manutenção, PCM, RH e financeiro para quem quer sair das planilhas. Escritos por quem opera e desenvolve sistemas no Brasil.",
+        "publisher": {
+          "@id": "https://www.lynustech.com.br/#org"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Sobre o que é o blog da Lynus?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sobre gestão da operação: manutenção e PCM, estoque e compras, sistemas de gestão e software sob medida, sempre com exemplos práticos de empresas brasileiras."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quem escreve os artigos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ricardo Henrique Pereira da Luz, fundador da Lynus Tecnologia. Ele é administrador de empresas com MBA em Logística e trabalhou com almoxarifado, suprimentos e planejamento de manutenção antes de desenvolver sistemas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como tiro uma dúvida sobre um artigo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pelo WhatsApp ou pelo e-mail ricardoluz@lynustech.com.br. Os botões de contato estão no fim de cada artigo."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Início",
+            "item": "https://www.lynustech.com.br/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://www.lynustech.com.br/blog.html"
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>
 <body>
+  <header class="site-header">
   <nav class="nav"><div class="wrap nav-inner"><a class="wordmark" href="index.html" aria-label="Lynus Tech"><div class="logo-mark"><div class="logo-bars" aria-hidden="true"><div class="logo-col"><div class="logo-px" style="animation-delay:0.00s"></div><div class="logo-px logo-px-top" style="animation-delay:0.04s"></div></div><div class="logo-col"><div class="logo-px" style="animation-delay:0.07s"></div><div class="logo-px" style="animation-delay:0.11s"></div><div class="logo-px" style="animation-delay:0.15s"></div><div class="logo-px logo-px-top" style="animation-delay:0.19s"></div></div><div class="logo-col"><div class="logo-px" style="animation-delay:0.14s"></div><div class="logo-px" style="animation-delay:0.18s"></div><div class="logo-px" style="animation-delay:0.22s"></div><div class="logo-px" style="animation-delay:0.26s"></div><div class="logo-px" style="animation-delay:0.30s"></div><div class="logo-px logo-px-top" style="animation-delay:0.34s"></div></div><div class="logo-col"><div class="logo-px" style="animation-delay:0.21s"></div><div class="logo-px" style="animation-delay:0.25s"></div><div class="logo-px" style="animation-delay:0.29s"></div><div class="logo-px" style="animation-delay:0.33s"></div><div class="logo-px logo-px-top" style="animation-delay:0.37s"></div></div><div class="logo-col"><div class="logo-px" style="animation-delay:0.28s"></div><div class="logo-px" style="animation-delay:0.32s"></div><div class="logo-px logo-px-top" style="animation-delay:0.36s"></div></div></div><span class="logo-text">LYNUS</span></div></a><div class="nav-links"><a href="index.html#diagnostico">Diagnóstico</a><a href="index.html#servicos">Serviços</a><a href="index.html#quem-faz">Quem faz</a><a href="index.html#perguntas">Perguntas</a><a href="blog.html" aria-current="page">Blog</a></div><div class="nav-actions"><a class="btn btn-primary btn-sm" href="index.html#contato">Agendar diagnóstico</a></div></div></nav>
+  </header>
   <script src="logo.js"></script>
 
   <main class="wrap">
@@ -153,6 +207,24 @@
         </a>
       </li>
     </ul>
+
+    <section class="blog-faq">
+      <h2>Perguntas frequentes</h2>
+      <div class="faq">
+        <details>
+          <summary>Sobre o que é o blog da Lynus?</summary>
+          <p>Sobre gestão da operação: manutenção e PCM, estoque e compras, sistemas de gestão e software sob medida, sempre com exemplos práticos de empresas brasileiras.</p>
+        </details>
+        <details>
+          <summary>Quem escreve os artigos?</summary>
+          <p>Ricardo Henrique Pereira da Luz, fundador da Lynus Tecnologia. Ele é administrador de empresas com MBA em Logística e trabalhou com almoxarifado, suprimentos e planejamento de manutenção antes de desenvolver sistemas.</p>
+        </details>
+        <details>
+          <summary>Como tiro uma dúvida sobre um artigo?</summary>
+          <p>Pelo WhatsApp ou pelo e-mail ricardoluz@lynustech.com.br. Os botões de contato estão no fim de cada artigo.</p>
+        </details>
+      </div>
+    </section>
   </main>
 
   <footer>

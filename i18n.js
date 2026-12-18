@@ -54,12 +54,13 @@
     return normalize(list[0]);
   }
 
-  // Googlebot, Lighthouse e outros clientes automatizados indexam o português.
+  // Googlebot, robôs de IA (ChatGPT, Claude, Perplexity), Lighthouse e navegadores
+  // automatizados leem sempre o português, sem tradução.
   function isCrawler() {
     try { if (navigator.webdriver) return true; } catch (e) {}
     var ua = "";
     try { ua = String(navigator.userAgent || ""); } catch (e) {}
-    return /bot|crawl|spider|slurp|googlebot|bingbot|google-inspectiontool|lighthouse|chrome-lighthouse|facebookexternalhit|whatsapp|linkedinbot|twitterbot|yandex|baidu|duckduck|applebot/i.test(ua);
+    return /bot|crawl|spider|slurp|googlebot|bingbot|google-inspectiontool|lighthouse|chrome-lighthouse|facebookexternalhit|whatsapp|linkedinbot|twitterbot|yandex|baidu|duckduck|applebot|chatgpt|openai|claude|anthropic|perplexity|ccbot|amazonbot|meta-externalagent|cohere|mistral|headlesschrome|firecrawl/i.test(ua);
   }
 
   var saved = null;
