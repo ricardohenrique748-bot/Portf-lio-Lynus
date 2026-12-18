@@ -1,0 +1,46 @@
+# Lynus Tecnologia
+
+> Empresa brasileira de desenvolvimento de sistemas de gestão sob medida para empresas: compras, estoque e almoxarifado, manutenção (PCM), RH, financeiro, PDV, oficina mecânica, aplicativos e integração com ERP. Sede em São José do Rio Preto (SP), com atendimento online em todo o Brasil.
+
+A Lynus foi fundada por Ricardo Henrique Pereira da Luz, administrador com MBA em Logística, que trabalhou com suprimentos, almoxarifado e planejamento de manutenção antes de desenvolver sistemas. O trabalho começa por um diagnóstico de processos em 7 dias, segue com escopo por escrito e entregas quinzenais, e pode conviver com o ERP fiscal que a empresa já usa. O site não publica tabela de preço: cada proposta é feita depois do diagnóstico.
+
+Contato: WhatsApp +55 99 99175-4232 (https://wa.me/5599991754232) ou ricardoluz@lynustech.com.br.
+
+## Empresa
+
+- [Página inicial](https://www.lynustech.com.br/): Sistema de gestão empresarial sob medida, também para pequenas empresas. Compras, estoque, RH, financeiro e manutenção. São José do Rio Preto, online no Brasil.
+
+## Serviços
+
+- [Desenvolvimento de Software Sob Medida para Empresas](https://www.lynustech.com.br/desenvolvimento-de-sistemas-sob-medida.html): Desenvolvimento de software sob medida e criação de sistemas para empresas. Escopo por escrito e entregas quinzenais. São José do Rio Preto, online no Brasil.
+- [Diagnóstico de Processos e Custos em 7 Dias](https://www.lynustech.com.br/diagnostico-de-processos.html): Diagnóstico de processos e custos em 7 dias: mapa da operação, indicadores, esboço das telas e 5 ações. Valor fechado. São José do Rio Preto, online no Brasil.
+- [Sistema de Compras para Empresas, Sob Medida](https://www.lynustech.com.br/sistema-de-compras.html): Sistema de compras para empresas e para o setor de compras: requisição, cotação, alçada e pedido, ligados ao estoque. São José do Rio Preto, online no Brasil.
+- [Controle de Estoque para Pequenas Empresas](https://www.lynustech.com.br/sistema-de-estoque-e-almoxarifado.html): Controle de estoque para pequenas empresas: entradas, saídas, inventário e ponto de pedido. São José do Rio Preto, com atendimento online no Brasil.
+- [Sistema de Gestão de Manutenção Industrial](https://www.lynustech.com.br/sistema-de-manutencao-pcm.html): Sistema de gestão de manutenção para frota, máquinas e instalações, com OS, preventiva, MTBF e MTTR. Atendimento online a partir de São José do Rio Preto.
+- [Sistema de RH e Departamento Pessoal Sob Medida](https://www.lynustech.com.br/sistema-de-rh.html): Sistema de RH com admissão, documentos, férias, ASO, treinamentos e EPI, com alerta antes do vencimento. São José do Rio Preto, atendimento online no Brasil.
+- [Sistema Financeiro e de Custos para Empresas](https://www.lynustech.com.br/sistema-financeiro.html): Sistema financeiro com contas a pagar e a receber, fluxo de caixa, DRE e custo por centro de custo. Integra ao ERP fiscal se já existe. Online em todo o Brasil.
+- [Sistema PDV para Loja e Frente de Caixa](https://www.lynustech.com.br/sistema-pdv.html): Sistema PDV para loja com frente de caixa e controle de estoque e vendas na hora. Orçamento, crédito e DRE. Atendimento online em todo o Brasil.
+- [Sistema para Oficina Mecânica: OS, Peças e NFS-e](https://www.lynustech.com.br/sistema-para-oficina-mecanica.html): Sistema para oficina mecânica: check-in, checklist, OS com orçamento, peças, caixa e NFS-e. São José do Rio Preto, com atendimento online em todo o Brasil.
+- [Aplicativo Sob Medida e Integração com ERP](https://www.lynustech.com.br/integracoes-e-apps.html): Aplicativo sob medida para Android, offline, com painéis e integração com o ERP já em uso. São José do Rio Preto, atendimento online no Brasil.
+
+## Blog
+
+- [Blog de gestão e sistemas para empresas](https://www.lynustech.com.br/blog.html): Artigos sobre compras, estoque, manutenção, PCM, RH e financeiro para quem quer sair das planilhas. Escritos por quem opera e desenvolve sistemas no Brasil.
+- [Sistema PDV para Loja: O que Precisa Ter e Quanto Custa](https://www.lynustech.com.br/blog-sistema-pdv-para-loja.html): Sistema PDV para loja: o que a frente de caixa precisa ter no balcão, no estoque e no caixa, e quais fatores mudam o custo. Sem tabela de preço.
+- [Sistema para Construtora: Obra, Compra e Custo](https://www.lynustech.com.br/blog-sistema-para-construtora.html): Sistema para construtora sob medida: como controlar obra, compra de material, almoxarifado, custo e equipe, e quando o pronto deixa de servir.
+- [O Que É PCM na Manutenção e o Analista de PCM](https://www.lynustech.com.br/blog-o-que-e-pcm.html): O que é PCM (Planejamento e Controle da Manutenção), para que serve, a rotina do analista de PCM, os indicadores que ele acompanha e como implantar do zero.
+- [MTBF e MTTR: Como Calcular na Manutenção](https://www.lynustech.com.br/blog-mtbf-e-mttr.html): MTBF e MTTR com fórmula e exemplo: como calcular o tempo médio entre falhas e o tempo médio de reparo, chegar à disponibilidade e evitar erros comuns.
+- [Curva ABC de Estoque: Como Fazer na Prática](https://www.lynustech.com.br/blog-curva-abc-estoque.html): Curva ABC de estoque passo a passo: como classificar os itens por valor de consumo, exemplo com 10 peças e o que muda na compra e no inventário de cada classe.
+- [Automação de Processos Empresariais no Brasil](https://www.lynustech.com.br/blog-automacao-de-processos-empresariais.html): Automação de processos empresariais: o que tirar da redigitação, da aprovação por mensagem e do relatório manual, e como contratar com escopo por escrito.
+- [Sistema de Gestão Logística Sob Medida](https://www.lynustech.com.br/blog-sistema-de-gestao-logistica.html): Sistema de gestão logística sob medida: quando entrega, armazém e frota não cabem no pronto, e como contratar com escopo por escrito antes de começar.
+- [Quanto Custa um Software Personalizado](https://www.lynustech.com.br/blog-desenvolvimento-de-software-sob-medida-quanto-custa.html): Quanto custa um software personalizado depende do escopo, dos dados e da integração. Sem tabela de preço: diagnóstico em 7 dias e proposta por escrito.
+- [Sistema Personalizado ou Pronto para Empresas](https://www.lynustech.com.br/blog-sistemas-personalizados-para-empresas.html): Sistemas personalizados para empresas ou sistema pronto: quando cada caminho faz sentido e quando o ERP fica só no fiscal e no contábil da empresa.
+- [Como Escolher uma Empresa de Software](https://www.lynustech.com.br/blog-empresa-de-desenvolvimento-de-software.html): Sete perguntas para escolher uma empresa de desenvolvimento de software: escopo por escrito, entregas, integração com ERP, LGPD e atendimento no Brasil.
+- [5 Sinais de que a Empresa Saiu das Planilhas](https://www.lynustech.com.br/blog-sinais-sair-das-planilhas.html): Retrabalho, dado desencontrado e decisão no escuro: cinco sinais de que a planilha virou o gargalo e a empresa já passou da fase de controlar tudo nela.
+- [Por Que o Saldo do Estoque Nunca Bate](https://www.lynustech.com.br/blog-estoque-que-nao-bate.html): Por que o saldo do estoque não bate com a prateleira: causas comuns da diferença entre sistema e físico, e como o inventário deixa de ser susto.
+- [Manutenção Corretiva, Preventiva e Preditiva](https://www.lynustech.com.br/blog-manutencao-preventiva-pcm.html): Diferenças entre manutenção corretiva, preventiva e preditiva, com exemplos, quando usar cada uma e como o PCM organiza o plano para reduzir paradas.
+
+## Optional
+
+- [Política de privacidade](https://www.lynustech.com.br/privacidade.html): Como a Lynus Tecnologia coleta, usa e protege os dados de quem visita o site e entra em contato, e como exercer os direitos previstos na LGPD.
+- [Sitemap](https://www.lynustech.com.br/sitemap.xml): lista de todas as páginas públicas do site.

@@ -1,4 +1,27 @@
+# Lynus Tecnologia: buscadores e assistentes de IA podem ler todo o site.
 User-agent: *
+Allow: /
+
+# Robôs de busca e de IA liberados de forma explícita
+User-agent: Googlebot
+User-agent: Google-Extended
+User-agent: Bingbot
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Amazonbot
+User-agent: meta-externalagent
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+User-agent: cohere-ai
+User-agent: CCBot
 Allow: /
 
 Sitemap: https://www.lynustech.com.br/sitemap.xml

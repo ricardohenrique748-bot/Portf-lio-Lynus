@@ -19,108 +19,120 @@
   <meta property="og:site_name" content="Lynus Tecnologia" />
   <meta property="og:image" content="https://www.lynustech.com.br/og-image.png" />
   <meta property="article:published_time" content="2026-12-13" />
-  <meta property="article:modified_time" content="2026-12-13" />
+  <meta property="article:modified_time" content="2026-12-18" />
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "BlogPosting",
-      "headline": "MTBF e MTTR: o que são, como calcular e como usar na manutenção",
-      "description": "MTBF e MTTR com fórmula e exemplo: como calcular o tempo médio entre falhas e o tempo médio de reparo, chegar à disponibilidade e evitar erros comuns.",
-      "datePublished": "2026-12-13",
-      "dateModified": "2026-12-13",
-      "inLanguage": "pt-BR",
-      "author": {
-        "@type": "Person",
-        "name": "Ricardo Henrique Pereira da Luz",
-        "url": "https://www.linkedin.com/in/ricardohenriquepereiradaluz/"
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "MTBF e MTTR: o que são, como calcular e como usar na manutenção",
+        "description": "MTBF e MTTR com fórmula e exemplo: como calcular o tempo médio entre falhas e o tempo médio de reparo, chegar à disponibilidade e evitar erros comuns.",
+        "datePublished": "2026-12-13",
+        "dateModified": "2026-12-18",
+        "inLanguage": "pt-BR",
+        "author": {
+          "@type": "Person",
+          "name": "Ricardo Henrique Pereira da Luz",
+          "url": "https://www.linkedin.com/in/ricardohenriquepereiradaluz/"
+        },
+        "publisher": {
+          "@id": "https://www.lynustech.com.br/#org"
+        },
+        "image": "https://www.lynustech.com.br/og-image.png",
+        "mainEntityOfPage": "https://www.lynustech.com.br/blog-mtbf-e-mttr.html",
+        "keywords": "mtbf e mttr, mtbf, mttr, como calcular mtbf, fórmula mtbf, mttf e mtbf, disponibilidade, indicadores de manutenção",
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "ABNT NBR 5462:1994, Confiabilidade e mantenabilidade",
+            "url": "https://www.normas.com.br/visualizar/abnt-nbr-nm/8044/abnt-nbr5462-confiabilidade-e-mantenabilidade"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "ABRAMAN, Associação Brasileira de Manutenção e Gestão de Ativos",
+            "url": "https://abramanoficial.org.br/quem-somos/sobre-abraman"
+          }
+        ]
       },
-      "publisher": {
-        "@id": "https://www.lynustech.com.br/#org"
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Qual a diferença entre MTBF e MTTR?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O MTBF mede quanto tempo, em média, o equipamento funciona entre uma falha e outra. O MTTR mede quanto tempo, em média, leva para colocar o equipamento de volta em operação depois de uma falha. O primeiro mostra confiabilidade. O segundo mostra a velocidade da manutenção."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual é a fórmula do MTBF?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MTBF = tempo total de operação ÷ número de falhas no período. O tempo de operação é o tempo em que o equipamento esteve disponível e funcionando, sem contar as horas paradas em reparo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual é a fórmula do MTTR?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MTTR = tempo total parado em reparo corretivo ÷ número de reparos no período. A empresa precisa definir se conta só o tempo de mão na máquina ou todo o tempo parado, incluindo espera de peça, e manter a mesma regra em todos os meses."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como calcular a disponibilidade com MTBF e MTTR?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Disponibilidade = MTBF ÷ (MTBF + MTTR). Com MTBF de 120 horas e MTTR de 5 horas, a disponibilidade é 120 ÷ 125 = 96%."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Manutenção preventiva entra no cálculo do MTBF?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. O MTBF conta falhas, ou seja, paradas não planejadas. A preventiva programada é tempo planejado e deve ser registrada à parte, para não distorcer o indicador."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Dá para calcular MTBF e MTTR em planilha?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dá, desde que cada falha esteja registrada em uma ordem de serviço com data e hora de início e fim, equipamento e tipo de manutenção. O problema costuma ser a qualidade do registro, não a conta."
+            }
+          }
+        ]
       },
-      "image": "https://www.lynustech.com.br/og-image.png",
-      "mainEntityOfPage": "https://www.lynustech.com.br/blog-mtbf-e-mttr.html",
-      "keywords": "mtbf e mttr, mtbf, mttr, como calcular mtbf, fórmula mtbf, mttf e mtbf, disponibilidade, indicadores de manutenção"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Qual a diferença entre MTBF e MTTR?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "O MTBF mede quanto tempo, em média, o equipamento funciona entre uma falha e outra. O MTTR mede quanto tempo, em média, leva para colocar o equipamento de volta em operação depois de uma falha. O primeiro mostra confiabilidade. O segundo mostra a velocidade da manutenção."
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Início",
+            "item": "https://www.lynustech.com.br/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://www.lynustech.com.br/blog.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "MTBF e MTTR",
+            "item": "https://www.lynustech.com.br/blog-mtbf-e-mttr.html"
           }
-        },
-        {
-          "@type": "Question",
-          "name": "Qual é a fórmula do MTBF?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "MTBF = tempo total de operação ÷ número de falhas no período. O tempo de operação é o tempo em que o equipamento esteve disponível e funcionando, sem contar as horas paradas em reparo."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Qual é a fórmula do MTTR?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "MTTR = tempo total parado em reparo corretivo ÷ número de reparos no período. A empresa precisa definir se conta só o tempo de mão na máquina ou todo o tempo parado, incluindo espera de peça, e manter a mesma regra em todos os meses."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Como calcular a disponibilidade com MTBF e MTTR?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Disponibilidade = MTBF ÷ (MTBF + MTTR). Com MTBF de 120 horas e MTTR de 5 horas, a disponibilidade é 120 ÷ 125 = 96%."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Manutenção preventiva entra no cálculo do MTBF?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Não. O MTBF conta falhas, ou seja, paradas não planejadas. A preventiva programada é tempo planejado e deve ser registrada à parte, para não distorcer o indicador."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Dá para calcular MTBF e MTTR em planilha?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Dá, desde que cada falha esteja registrada em uma ordem de serviço com data e hora de início e fim, equipamento e tipo de manutenção. O problema costuma ser a qualidade do registro, não a conta."
-          }
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Início",
-          "item": "https://www.lynustech.com.br/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Blog",
-          "item": "https://www.lynustech.com.br/blog.html"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "MTBF e MTTR",
-          "item": "https://www.lynustech.com.br/blog-mtbf-e-mttr.html"
-        }
-      ]
-    }
-  ]
-}
+        ]
+      }
+    ]
+  }
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -130,7 +142,9 @@
   <script src="i18n.js"></script>
 </head>
 <body>
+  <header class="site-header">
   <nav class="nav"><div class="wrap nav-inner"><a class="wordmark" href="index.html" aria-label="Lynus Tech"><div class="logo-mark"><div class="logo-bars" aria-hidden="true"><div class="logo-col"><div class="logo-px" style="animation-delay:0.00s"></div><div class="logo-px logo-px-top" style="animation-delay:0.04s"></div></div><div class="logo-col"><div class="logo-px" style="animation-delay:0.07s"></div><div class="logo-px" style="animation-delay:0.11s"></div><div class="logo-px" style="animation-delay:0.15s"></div><div class="logo-px logo-px-top" style="animation-delay:0.19s"></div></div><div class="logo-col"><div class="logo-px" style="animation-delay:0.14s"></div><div class="logo-px" style="animation-delay:0.18s"></div><div class="logo-px" style="animation-delay:0.22s"></div><div class="logo-px" style="animation-delay:0.26s"></div><div class="logo-px" style="animation-delay:0.30s"></div><div class="logo-px logo-px-top" style="animation-delay:0.34s"></div></div><div class="logo-col"><div class="logo-px" style="animation-delay:0.21s"></div><div class="logo-px" style="animation-delay:0.25s"></div><div class="logo-px" style="animation-delay:0.29s"></div><div class="logo-px" style="animation-delay:0.33s"></div><div class="logo-px logo-px-top" style="animation-delay:0.37s"></div></div><div class="logo-col"><div class="logo-px" style="animation-delay:0.28s"></div><div class="logo-px" style="animation-delay:0.32s"></div><div class="logo-px logo-px-top" style="animation-delay:0.36s"></div></div></div><span class="logo-text">LYNUS</span></div></a><div class="nav-links"><a href="index.html#diagnostico">Diagnóstico</a><a href="index.html#servicos">Serviços</a><a href="index.html#quem-faz">Quem faz</a><a href="index.html#perguntas">Perguntas</a><a href="blog.html" aria-current="page">Blog</a></div><div class="nav-actions"><a class="btn btn-primary btn-sm" href="index.html#contato">Agendar diagnóstico</a></div></div></nav>
+  </header>
   <script src="logo.js"></script>
 
 
@@ -249,6 +263,11 @@
           <p>Dá, desde que cada falha esteja registrada em uma ordem de serviço com data e hora de início e fim, equipamento e tipo de manutenção. O problema costuma ser a qualidade do registro, não a conta.</p>
         </details>
       </div>
+      <h2>Fontes e leitura complementar</h2>
+      <ul class="fontes">
+        <li><a href="https://www.normas.com.br/visualizar/abnt-nbr-nm/8044/abnt-nbr5462-confiabilidade-e-mantenabilidade" rel="noopener" target="_blank">ABNT NBR 5462:1994, Confiabilidade e mantenabilidade</a>: norma brasileira que define os termos de confiabilidade e mantenabilidade usados na manutenção.</li>
+        <li><a href="https://abramanoficial.org.br/quem-somos/sobre-abraman" rel="noopener" target="_blank">ABRAMAN, Associação Brasileira de Manutenção e Gestão de Ativos</a>: entidade que reúne profissionais, empresas e instituições de manutenção no Brasil.</li>
+      </ul>
     </article>
 
     <div class="cta">
@@ -261,7 +280,7 @@
       </div>
     </div>
 
-    <p class="related">Veja também: <a href="blog-manutencao-preventiva-pcm.html">corretiva, preventiva e preditiva</a><a href="sistema-de-manutencao-pcm.html">sistema de manutenção e PCM</a><a href="blog-sinais-sair-das-planilhas.html">sinais para sair das planilhas</a></p>
+    <p class="related">Veja também: <a href="blog-manutencao-preventiva-pcm.html">corretiva, preventiva e preditiva</a><a href="sistema-de-manutencao-pcm.html">sistema de manutenção e PCM</a><a href="blog-sinais-sair-das-planilhas.html">sinais para sair das planilhas</a><a href="blog-o-que-e-pcm.html">o que é PCM</a></p>
     <a class="back-blog" href="blog.html">← Ver todos os artigos</a>
 
     <!-- Comentários: em artigo novo, copie estas duas linhas. data-post = arquivo sem .html -->
