@@ -242,10 +242,13 @@ const SOBRE = {
     { t: "Planejamento de manutenção",    x: "PCM de linha amarela e frota diesel, até supervisor de planejamento" },
     { t: "Desenvolvimento full stack",    x: "Sistemas web, apps Android e iOS e automação" },
   ],
-  clientesTitulo: "Empresas que confiam na Lynus",
-  // Logo nova: salve em clientes/ (PNG transparente, ~640px de largura) e adicione aqui.
+  clientesEyebrow: "Clientes",
+  clientesTitulo: "Operações reais rodando com a Lynus",
+  clientesTexto: "Empresas de campo, frota e equipamento pesado: o mesmo tipo de operação em que a Lynus nasceu.",
+  // Cliente novo: logo em clientes/ (PNG transparente, ~640px) e a cor principal da marca em "cor".
   clientes: [
-    { nome: "Oliveira Locações", logo: "clientes/oliveira-locacoes.png", w: 640, h: 358 },
+    { nome: "Oliveira Locações", segmento: "Locação de caminhões e guindastes", cor: "#ffe400",
+      logo: "clientes/oliveira-locacoes.png", w: 640, h: 358 },
   ],
 };
 

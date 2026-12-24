@@ -616,11 +616,21 @@ function Sobre() {
         </div>
 
         <div className="reveal clientes">
-          <p className="clientes-titulo">{SOBRE.clientesTitulo}</p>
-          <ul className="clientes-logos">
+          <div className="clientes-head">
+            <span className="eyebrow"><span className="dot"/>{SOBRE.clientesEyebrow}</span>
+            <h3 className="clientes-titulo">{SOBRE.clientesTitulo}</h3>
+            <p className="clientes-texto">{SOBRE.clientesTexto}</p>
+          </div>
+          <ul className={"clientes-palcos" + (SOBRE.clientes.length === 1 ? " clientes-um" : "")}>
             {SOBRE.clientes.map((c) => (
-              <li key={c.nome}>
-                <img src={c.logo} alt={c.nome} title={c.nome} width={c.w} height={c.h} loading="lazy" decoding="async" />
+              <li key={c.nome} className="cliente-palco" style={{ "--cor": c.cor }}>
+                <span className="cliente-canto cliente-canto-a" aria-hidden="true"/>
+                <span className="cliente-canto cliente-canto-b" aria-hidden="true"/>
+                <img src={c.logo} alt={c.nome} width={c.w} height={c.h} loading="lazy" decoding="async" />
+                <div className="cliente-legenda">
+                  <strong>{c.nome}</strong>
+                  <span>{c.segmento}</span>
+                </div>
               </li>
             ))}
           </ul>
