@@ -615,32 +615,15 @@ function Sobre() {
           </ol>
         </div>
 
-        <div className="reveal">
-          <div className="sobre-founders">
-            {/* Ricardo */}
-            <div className="sobre-founder">
-              <div className="sobre-founder-avatar">
-                <img src={SOBRE.founder.photo} alt="Ricardo Henrique, fundador da Lynus Tecnologia em São José do Rio Preto"
-                  width="480" height="720" sizes="52px" loading="lazy" decoding="async" />
-              </div>
-              <div>
-                <strong>{SOBRE.founder.name}</strong>
-                <span>{SOBRE.founder.role}</span>
-              </div>
-              <p className="sobre-founder-bio">{SOBRE.founder.bio}</p>
-            </div>
-            {/* Walisson */}
-            <div className="sobre-founder">
-              <div className="sobre-founder-avatar sobre-founder-initials">
-                <span>{SOBRE.coFounder.initials}</span>
-              </div>
-              <div>
-                <strong>{SOBRE.coFounder.name}</strong>
-                <span>{SOBRE.coFounder.role}</span>
-              </div>
-              <p className="sobre-founder-bio">{SOBRE.coFounder.bio}</p>
-            </div>
-          </div>
+        <div className="reveal clientes">
+          <p className="clientes-titulo">{SOBRE.clientesTitulo}</p>
+          <ul className="clientes-logos">
+            {SOBRE.clientes.map((c) => (
+              <li key={c.nome}>
+                <img src={c.logo} alt={c.nome} title={c.nome} width={c.w} height={c.h} loading="lazy" decoding="async" />
+              </li>
+            ))}
+          </ul>
         </div>
 
       </div>

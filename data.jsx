@@ -242,18 +242,11 @@ const SOBRE = {
     { t: "Planejamento de manutenção",    x: "PCM de linha amarela e frota diesel, até supervisor de planejamento" },
     { t: "Desenvolvimento full stack",    x: "Sistemas web, apps Android e iOS e automação" },
   ],
-  founder: {
-    name: "Ricardo Henrique",
-    role: "Fundador",
-    bio: "Profissional com atuação em planejamento de manutenção, PCM, compras, gestão de indicadores e desenvolvimento de sistemas.",
-    photo: "ricardo.jpg",
-  },
-  coFounder: {
-    name: "Walisson Felipe",
-    role: "Co-fundador",
-    bio: "Profissional com atuação em análise de dados, Power BI, SQL, automação de relatórios e inteligência empresarial aplicada a processos corporativos.",
-    initials: "WF",
-  },
+  clientesTitulo: "Empresas que confiam na Lynus",
+  // Logo nova: salve em clientes/ (PNG transparente, ~640px de largura) e adicione aqui.
+  clientes: [
+    { nome: "Oliveira Locações", logo: "clientes/oliveira-locacoes.png", w: 640, h: 358 },
+  ],
 };
 
 window.LYNUS = { ACCENTS, applyAccent, hexToRgba, NAV, HERO, FEATURES, DIAGNOSTICO, SOLUCOES, VANTAGENS, PROCESSO, FAQ, CONTATO, FOOTER, SOBRE, WHATSAPP_NUMERO, waLink, SO_EMAIL, observeVisible, startVisibility };
