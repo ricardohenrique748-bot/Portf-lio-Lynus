@@ -366,18 +366,18 @@
 
 /* ---- Clientes: vitrine com "palco" para cada logo ---- */
 .clientes {
-  display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.4fr); gap: 48px; align-items: center;
+  display: grid; grid-template-columns: 1fr; gap: 32px;
   margin-top: 72px; padding-top: 56px; border-top: 1px solid var(--border);
 }
 .clientes-titulo { font-size: clamp(24px, 3vw, 32px); line-height: 1.15; letter-spacing: -0.02em; color: var(--text); margin: 14px 0 12px; }
-.clientes-texto { color: var(--text-2); font-size: 15.5px; line-height: 1.65; margin: 0; max-width: 380px; }
-.clientes-palcos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
+.clientes-texto { color: var(--text-2); font-size: 15.5px; line-height: 1.65; margin: 0; max-width: 560px; }
+.clientes-palcos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
 .clientes-um { grid-template-columns: 1fr; }
 .cliente-palco {
   --cor: var(--accent);
   position: relative; overflow: hidden; isolation: isolate;
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px;
-  min-height: 300px; padding: 44px 32px 28px; border-radius: 22px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
+  min-height: 210px; padding: 32px 20px 22px; border-radius: 18px;
   background:
     radial-gradient(60% 55% at 50% 42%, color-mix(in srgb, var(--cor) 22%, transparent), transparent 70%),
     linear-gradient(180deg, rgba(255,255,255,0.035), rgba(255,255,255,0.01));
@@ -401,17 +401,18 @@
   box-shadow: 0 30px 70px -30px color-mix(in srgb, var(--cor) 45%, transparent); }
 .cliente-palco:hover::after { left: 130%; }
 .cliente-palco img {
-  width: min(100%, 360px); height: auto; max-height: 200px; object-fit: contain; filter: drop-shadow(0 8px 28px color-mix(in srgb, var(--cor) 35%, transparent));
+  width: min(100%, 220px); height: auto; max-height: 110px; object-fit: contain; filter: drop-shadow(0 8px 28px color-mix(in srgb, var(--cor) 35%, transparent));
   transition: transform .5s cubic-bezier(.16,1,.3,1);
 }
 .cliente-palco:hover img { transform: scale(1.04); }
-.cliente-canto { position: absolute; width: 18px; height: 18px; border-color: color-mix(in srgb, var(--cor) 70%, transparent); border-style: solid; opacity: .7; }
-.cliente-canto-a { top: 16px; left: 16px; border-width: 1.5px 0 0 1.5px; border-top-left-radius: 6px; }
-.cliente-canto-b { bottom: 16px; right: 16px; border-width: 0 1.5px 1.5px 0; border-bottom-right-radius: 6px; }
+.cliente-canto { position: absolute; width: 14px; height: 14px; border-color: color-mix(in srgb, var(--cor) 70%, transparent); border-style: solid; opacity: .7; }
+.cliente-canto-a { top: 12px; left: 12px; border-width: 1.5px 0 0 1.5px; border-top-left-radius: 6px; }
+.cliente-canto-b { bottom: 12px; right: 12px; border-width: 0 1.5px 1.5px 0; border-bottom-right-radius: 6px; }
 .cliente-legenda { display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; }
-.cliente-legenda strong { color: var(--text); font-size: 15px; font-weight: 600; }
-.cliente-legenda span { font-family: var(--mono); font-size: 11px; letter-spacing: .08em; line-height: 1.5; text-transform: uppercase; color: var(--cor); opacity: .85; }
-@media (max-width: 860px) { .clientes { grid-template-columns: 1fr; gap: 28px; margin-top: 56px; padding-top: 40px; } .cliente-palco { min-height: 240px; } }
+.cliente-legenda strong { color: var(--text); font-size: 14px; font-weight: 600; }
+.cliente-legenda span { font-family: var(--mono); font-size: 10px; letter-spacing: .06em; line-height: 1.5; text-transform: uppercase; color: var(--cor); opacity: .85; }
+@media (max-width: 960px) { .clientes-palcos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 860px) { .clientes { gap: 24px; margin-top: 56px; padding-top: 40px; } .cliente-palco { min-height: 180px; } }
 @media (prefers-reduced-motion: reduce) { .cliente-palco, .cliente-palco img, .cliente-palco::after { transition: none; } }
 
 .sobre-values {
