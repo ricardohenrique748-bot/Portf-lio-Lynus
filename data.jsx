@@ -249,6 +249,8 @@ const SOBRE = {
   clientes: [
     { nome: "Oliveira Locações", segmento: "Locação de caminhões e guindastes", cor: "#ffe400",
       logo: "clientes/oliveira-locacoes.png", w: 640, h: 358 },
+    { nome: "Center Truck", segmento: "", cor: "#e3001b",
+      logo: "clientes/center-truck.png", w: 934, h: 513 },
   ],
 };
 

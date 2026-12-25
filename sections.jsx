@@ -629,7 +629,7 @@ function Sobre() {
                 <img src={c.logo} alt={c.nome} width={c.w} height={c.h} loading="lazy" decoding="async" />
                 <div className="cliente-legenda">
                   <strong>{c.nome}</strong>
-                  <span>{c.segmento}</span>
+                  {c.segmento && <span>{c.segmento}</span>}
                 </div>
               </li>
             ))}
