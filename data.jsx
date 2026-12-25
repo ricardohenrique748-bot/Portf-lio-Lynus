@@ -251,6 +251,10 @@ const SOBRE = {
       logo: "clientes/oliveira-locacoes.png", w: 640, h: 358 },
     { nome: "Center Truck", segmento: "", cor: "#e3001b",
       logo: "clientes/center-truck.png", w: 934, h: 513 },
+    { nome: "Eleva Truck", segmento: "", cor: "#ec6f1f",
+      logo: "clientes/eleva-truck.png", w: 923, h: 569 },
+    { nome: "Safe Truck", segmento: "", cor: "#2b33d6",
+      logo: "clientes/safe-truck.png", w: 526, h: 412 },
   ],
 };
 

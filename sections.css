@@ -401,7 +401,7 @@
   box-shadow: 0 30px 70px -30px color-mix(in srgb, var(--cor) 45%, transparent); }
 .cliente-palco:hover::after { left: 130%; }
 .cliente-palco img {
-  width: min(100%, 360px); height: auto; filter: drop-shadow(0 8px 28px color-mix(in srgb, var(--cor) 35%, transparent));
+  width: min(100%, 360px); height: auto; max-height: 200px; object-fit: contain; filter: drop-shadow(0 8px 28px color-mix(in srgb, var(--cor) 35%, transparent));
   transition: transform .5s cubic-bezier(.16,1,.3,1);
 }
 .cliente-palco:hover img { transform: scale(1.04); }
