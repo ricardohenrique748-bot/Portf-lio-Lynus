@@ -497,7 +497,7 @@ function ServicosGrid({ id, dados }) {
         </div>
         <div className={"solucoes-grid reveal" + (dados.cols2 ? " solucoes-grid-2" : "")}>
           {dados.items.map((s) => (
-            <a key={s.id} href={s.href} className={"solucao-card glass" + (s.wide ? " solucao-wide" : "")}>
+            <a key={s.id} href={s.href} className="solucao-card glass">
               <div className="bento-icon"><Icon name={s.icon} /></div>
               <h3 className="solucao-title">{s.title}</h3>
               <p className="solucao-desc">{s.desc}</p>

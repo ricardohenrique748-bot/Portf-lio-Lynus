@@ -124,7 +124,7 @@ const SOLUCOES = {
   title: "Sistema de gestão por módulos",
   sub: "Sistema de gestão empresarial para pequenas empresas e para operações maiores. Você começa pelo módulo que mais dói e liga o próximo sem redigitar.",
   items: [
-    { id: "manutencao", title: "Manutenção e PCM", icon: "wrench", href: "sistema-de-manutencao-pcm.html", wide: true,
+    { id: "manutencao", title: "Manutenção e PCM", icon: "wrench", href: "sistema-de-manutencao-pcm.html",
       desc: "A preventiva avisa antes de vencer e cada equipamento tem histórico e custo registrados.",
       itens: ["Ordens de serviço e preventiva por km, hora ou data", "Backlog, MTBF e MTTR", "Frota, máquinas e instalações"] },
     { id: "financeiro", title: "Financeiro e custos", icon: "coin", href: "sistema-financeiro.html",

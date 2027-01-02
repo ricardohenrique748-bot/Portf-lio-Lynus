@@ -231,18 +231,16 @@
 
 /* ---------- SOLUÇÕES (grade modular estilo categorias) ---------- */
 .solucoes-grid {
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;
 }
 .solucoes-grid-2 { grid-template-columns: repeat(2, 1fr); }
-.solucoes-grid-2 .solucao-desc { flex: none; }
-.solucoes-grid-2 .solucao-itens { flex: 1; align-content: start; }
-@media (min-width: 981px) { .solucao-wide { grid-column: span 2; } }
 @media (max-width: 980px) { .solucoes-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) { .solucoes-grid { grid-template-columns: 1fr; } }
 
 .solucao-card {
   border-radius: 18px; padding: 28px 26px; text-decoration: none; color: inherit;
-  display: flex; flex-direction: column; gap: 10px; position: relative;
+  /* ícone, título, texto, lista e link alinhados entre os cartões da mesma fileira */
+  display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 10px; position: relative;
   border: 1px solid var(--border);
   transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
@@ -261,7 +259,7 @@
 
 .solucao-icon { font-size: 24px; line-height: 1; }
 .solucao-title { font-size: 17px; font-weight: 700; color: var(--text); letter-spacing: -0.02em; }
-.solucao-desc { font-size: 13.5px; color: var(--text-2); line-height: 1.6; flex: 1; }
+.solucao-desc { font-size: 13.5px; color: var(--text-2); line-height: 1.6; }
 
 .solucao-tags { display: flex; flex-wrap: wrap; gap: 6px; }
 .solucao-tag {
@@ -625,7 +623,7 @@
 /* ---------- MÓDULOS (lista dentro do card) ---------- */
 .solucoes-grid { margin-top: 44px; }
 .solucao-card .bento-icon { margin-bottom: 6px; }
-.solucao-itens { list-style: none; display: grid; gap: 6px; margin: 4px 0 8px; }
+.solucao-itens { list-style: none; display: grid; align-content: start; gap: 6px; margin: 4px 0 8px; }
 .solucao-itens li { position: relative; padding-left: 16px; font-size: 13.5px; color: var(--text-2); line-height: 1.5; }
 .solucao-itens li::before {
   content: ""; position: absolute; left: 0; top: 0.6em; width: 6px; height: 6px; border-radius: 2px;
