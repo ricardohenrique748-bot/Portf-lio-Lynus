@@ -160,74 +160,16 @@ function PageLoader() {
 
   return (
     <div className="page-loader">
-      <div className="loader-mark">
-        <div className="logo-bars" aria-hidden="true">
-          {[2,4,6,5,3].map((h, ci) => (
-            <div key={ci} className="logo-col">
-              {Array.from({ length: h }, (_, ri) => (
-                <div key={ri}
-                  className={'logo-px' + (ri === h - 1 ? ' logo-px-top' : '')}
-                  style={{ animationDelay: `${ci * 0.07 + ri * 0.04}s` }}
-                />
-              ))}
-            </div>
-          ))}
-        </div>
-        <span className="logo-text loader-text">LYNUS</span>
-      </div>
+      <img className="loader-mark" src="logo-estatica.svg" alt="" />
       <div className="loader-track"><div className="loader-fill" /></div>
     </div>
   );
 }
 
 function Wordmark() {
-  const BASE    = [2, 4, 6, 5, 3];
-  const MAX     = [4, 6, 8, 7, 5];
-  const targets = useRef([...BASE]);
-  const [heights, setHeights] = useState(BASE);
-  const [live,    setLive]    = useState(false);
-
-  /* start equalizer after build-in animation */
-  useEffect(() => {
-    const t = setTimeout(() => setLive(true), 2600);
-    return () => clearTimeout(t);
-  }, []);
-
-  useEffect(() => {
-    if (!live) return;
-    const id = setInterval(() => {
-      targets.current = targets.current.map((h, i) =>
-        Math.random() < 0.55
-          ? Math.max(1, Math.min(MAX[i], h + (Math.random() < 0.5 ? 1 : -1)))
-          : h
-      );
-      setHeights(prev => prev.map((h, i) => {
-        if (h < targets.current[i]) return h + 1;
-        if (h > targets.current[i]) return h - 1;
-        return h;
-      }));
-    }, 150);
-    return () => clearInterval(id);
-  }, [live]);
-
   return (
     <a className="wordmark" href="#top" aria-label="Lynus Tech">
-      <div className="logo-mark">
-        <div className="logo-bars" aria-hidden="true">
-          {heights.map((h, ci) => (
-            <div key={ci} className="logo-col">
-              {Array.from({ length: h }, (_, ri) => (
-                <div
-                  key={ri}
-                  className={'logo-px' + (ri === h - 1 ? ' logo-px-top' : '')}
-                  style={{ animationDelay: live ? '0s' : `${1.5 + ci * 0.07 + ri * 0.04}s` }}
-                />
-              ))}
-            </div>
-          ))}
-        </div>
-        <span className="logo-text">LYNUS</span>
-      </div>
+      <img src="logo.svg" alt="" width="582" height="142" />
     </a>
   );
 }
@@ -241,6 +183,7 @@ function Icon({ name }) {
     bell: <path {...p} d="M6 9a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6M10 20a2 2 0 0 0 4 0" />,
     doc: <g {...p}><path d="M7 3h7l5 5v13H7z" /><path d="M14 3v5h5M10 13h6M10 17h6" /></g>,
     plug: <g {...p}><path d="M12 3v6M9 9h6M8 9v3a4 4 0 0 0 8 0V9M12 16v5" /></g>,
+    megaphone: <g {...p}><path d="M4 10v4h3l10 5V5L7 10zM20 9.5a4 4 0 0 1 0 5" /><path d="M8 14.5 9.5 20h2.5l-1.2-4" /></g>,
     bolt: <path {...p} d="M13 3 5 13h6l-1 8 8-10h-6z" />,
     shield: <path {...p} d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z" />,
     deploy: <g {...p}><rect x="2" y="3" width="14" height="10" rx="1.4" /><path d="M6 17h6M9 13v4" /><path d="M15 11l4-3-4-3M19 8h-6" /></g>,
@@ -543,31 +486,27 @@ function Diagnostico() {
   );
 }
 
-function SolucoesGrid() {
-  const { SOLUCOES } = window.LYNUS;
+function ServicosGrid({ id, dados }) {
   return (
-    <section className="section solucoes-section" id="servicos">
+    <section className="section solucoes-section" id={id}>
       <div className="wrap">
         <div className="section-head reveal">
-          <span className="eyebrow"><span className="dot"></span>{SOLUCOES.eyebrow}</span>
-          <h2>{SOLUCOES.title}</h2>
-          <p>{SOLUCOES.sub}</p>
+          {dados.eyebrow && <span className="eyebrow"><span className="dot"></span>{dados.eyebrow}</span>}
+          <h2>{dados.title}</h2>
+          {dados.sub && <p>{dados.sub}</p>}
         </div>
-        <div className="solucoes-grid reveal">
-          {SOLUCOES.items.map((s) => {
-            const Tag = s.href ? "a" : "div";
-            return (
-              <Tag key={s.id} href={s.href} className={"solucao-card glass" + (s.wide ? " solucao-wide" : "")}>
-                <div className="bento-icon"><Icon name={s.icon} /></div>
-                <h3 className="solucao-title">{s.title}</h3>
-                <p className="solucao-desc">{s.desc}</p>
-                <ul className="solucao-itens">
-                  {s.itens.map((it) => <li key={it}>{it}</li>)}
-                </ul>
-                {s.href && <span className="solucao-link">Saiba mais <span>→</span></span>}
-              </Tag>
-            );
-          })}
+        <div className={"solucoes-grid reveal" + (dados.cols2 ? " solucoes-grid-2" : "")}>
+          {dados.items.map((s) => (
+            <a key={s.id} href={s.href} className={"solucao-card glass" + (s.wide ? " solucao-wide" : "")}>
+              <div className="bento-icon"><Icon name={s.icon} /></div>
+              <h3 className="solucao-title">{s.title}</h3>
+              <p className="solucao-desc">{s.desc}</p>
+              <ul className="solucao-itens">
+                {s.itens.map((it) => <li key={it}>{it}</li>)}
+              </ul>
+              <span className="solucao-link">{s.link || "Saiba mais"} <span>→</span></span>
+            </a>
+          ))}
         </div>
       </div>
     </section>
@@ -686,7 +625,7 @@ function Faq() {
 
 function CTASection() {
   const { CONTATO, waLink, SO_EMAIL } = window.LYNUS;
-  const [form, setForm] = React.useState({ nome: '', empresa: '', porte: '', area: CONTATO.areas[0] });
+  const [form, setForm] = React.useState({ nome: '', empresa: '', porte: '', area: CONTATO.servicos[0] });
   const [error, setError] = React.useState('');
   const set = k => e => setForm(p => ({...p, [k]: e.target.value}));
   const send = e => {
@@ -699,11 +638,11 @@ function CTASection() {
       return;
     }
     setError('');
-    const msg = `Olá, Ricardo. Sou ${nome}, da ${empresa}. Temos ${form.porte} colaboradores. Área que mais precisa de controle: ${form.area}. Quero saber sobre o diagnóstico de processos.`;
+    const msg = `Olá, Ricardo. Sou ${nome}, da ${empresa}. Temos ${form.porte} colaboradores. Tenho interesse em: ${form.area}.`;
     if (window.lynusSaveLead) window.lynusSaveLead({ nome, empresa, porte: form.porte, area: form.area });
     if (window.lynusTrack) window.lynusTrack('lead', { method: canal === 'email' ? 'formulario-email' : 'formulario', porte: form.porte, area: form.area });
     if (canal === 'email') {
-      const assunto = `Diagnóstico de processos — ${empresa}`;
+      const assunto = `${form.area} — ${empresa}`;
       window.location.href = `mailto:${CONTATO.email}?subject=${encodeURIComponent(assunto)}&body=${encodeURIComponent(msg)}`;
     } else {
       window.open(waLink(msg), '_blank', 'noopener');
@@ -747,9 +686,9 @@ function CTASection() {
                   </select>
                 </div>
                 <div className="cf-field">
-                  <label className="cf-label" htmlFor="cf-area">Área que mais precisa de controle</label>
+                  <label className="cf-label" htmlFor="cf-area">Serviço de interesse</label>
                   <select id="cf-area" className="cf-input" value={form.area} onChange={set('area')}>
-                    {CONTATO.areas.map((a) => <option key={a}>{a}</option>)}
+                    {CONTATO.servicos.map((a) => <option key={a}>{a}</option>)}
                   </select>
                 </div>
               </div>
@@ -771,6 +710,7 @@ function Footer() {
     <footer className="footer">
       <div className="wrap footer-inner">
         <div className="footer-brand">
+          <img src="logo.svg" alt="Lynus" width="582" height="142" />
           <p>{FOOTER.tagline}</p>
         </div>
         <div className="footer-cols">
@@ -792,4 +732,4 @@ function Footer() {
 }
 
 /* ---- Mini dashboard preview (CSS-only mockup) ---- */
-window.LynusSections = { Nav, Hero, Features, Diagnostico, SolucoesGrid, Vantagens, Sobre, Processo, Faq, CTASection, Footer, Cursor, PageLoader, ThreeBackground };
+window.LynusSections = { Nav, Hero, Features, Diagnostico, ServicosGrid, Vantagens, Sobre, Processo, Faq, CTASection, Footer, Cursor, PageLoader, ThreeBackground };

@@ -50,7 +50,7 @@ const EMAIL = "ricardoluz@lynustech.com.br";
 const HERO = {
   title: ["Sistema de gestão", "feito por quem já", "viveu a operação."],
   titleAccentLine: 2,
-  sub: "A Lynus cria sistema de gestão sob medida para empresas de qualquer porte, inclusive as menores. Compras, estoque, RH, financeiro e manutenção no lugar de planilhas que não conversam.",
+  sub: "Consultoria de manutenção, PCM e financeiro e sistema de gestão sob medida para empresas de qualquer porte, inclusive as menores. Também cuidamos do marketing.",
   ctaPrimary: "Agendar diagnóstico",
   ctaSecondary: "Falar no WhatsApp",
   whatsapp: waLink("Olá, Ricardo. Vi o site da Lynus e quero entender o diagnóstico de processos."),
@@ -100,11 +100,36 @@ const DIAGNOSTICO = {
   ],
 };
 
+const SERVICOS = {
+  title: "Serviços",
+  cols2: true,
+  items: [
+    { id: "manutencao-pcm", title: "Consultoria em manutenção e PCM", icon: "wrench", href: "#contato", link: "Falar sobre manutenção e PCM",
+      desc: "Colocamos a manutenção para rodar planejada, com a sua equipe e os recursos que você já tem. Para frota, máquinas e instalações.",
+      itens: ["Plano de preventiva por km, hora ou data", "Planejamento e programação semanal dos serviços", "Rotina de ordem de serviço e controle de backlog", "Indicadores: MTBF, MTTR, disponibilidade e custo por equipamento", "Peças críticas definidas junto com o estoque e as compras"] },
+    { id: "financeiro", title: "Consultoria financeira", icon: "coin", href: "#contato", link: "Falar sobre financeiro",
+      desc: "Organizamos o financeiro para você saber para onde o dinheiro vai antes de o mês fechar.",
+      itens: ["Rotina de contas a pagar e a receber", "Fluxo de caixa realizado e projetado", "DRE gerencial", "Custo por centro de custo"] },
+    { id: "sob-medida", title: "Sistemas sob medida", icon: "flow", href: "#sistemas", link: "Ver os sistemas",
+      desc: "Sistema desenhado para o jeito que a sua empresa trabalha, no lugar das planilhas.",
+      itens: ["Módulos de gestão que conversam entre si", "Aplicativo para quem está no campo", "Painéis de indicadores", "Integração com o ERP que você já usa"] },
+    { id: "marketing", title: "Marketing", icon: "megaphone", href: "#contato", link: "Falar sobre marketing",
+      desc: "Cuidamos da presença da empresa na internet, da primeira impressão até o contato chegar no seu WhatsApp.",
+      itens: ["Redes sociais: calendário, textos, artes e publicação", "Anúncios no Google, Instagram e Facebook", "Site e página de vendas", "Google: perfil da empresa e posição nas buscas", "Identidade visual: logo, cores e materiais", "Relatório mensal com investimento e contatos recebidos"] },
+  ],
+};
+
 const SOLUCOES = {
-  eyebrow: "Serviços",
+  eyebrow: "Sistemas",
   title: "Sistema de gestão por módulos",
   sub: "Sistema de gestão empresarial para pequenas empresas e para operações maiores. Você começa pelo módulo que mais dói e liga o próximo sem redigitar.",
   items: [
+    { id: "manutencao", title: "Manutenção e PCM", icon: "wrench", href: "sistema-de-manutencao-pcm.html", wide: true,
+      desc: "A preventiva avisa antes de vencer e cada equipamento tem histórico e custo registrados.",
+      itens: ["Ordens de serviço e preventiva por km, hora ou data", "Backlog, MTBF e MTTR", "Frota, máquinas e instalações"] },
+    { id: "financeiro", title: "Financeiro e custos", icon: "coin", href: "sistema-financeiro.html",
+      desc: "Decisão de preço e de corte sem esperar o fechamento do mês.",
+      itens: ["Contas a pagar e a receber", "Fluxo de caixa e DRE gerencial", "Custo por centro de custo"] },
     { id: "compras", title: "Compras para empresas", icon: "cart", href: "sistema-de-compras.html",
       desc: "Da requisição ao pedido, com histórico de fornecedor e aprovação registrada.",
       itens: ["Requisição, cotação e comparativo", "Aprovação por alçada", "Pedido de compra e recebimento"] },
@@ -168,12 +193,12 @@ const CONTATO = {
   email: EMAIL,
   local: "São José do Rio Preto, SP. Atendimento em todo o Brasil.",
   portes: ["até 20", "de 21 a 50", "de 51 a 200", "mais de 200"],
-  areas: ["Compras", "Estoque", "Manutenção e PCM", "RH e departamento pessoal", "Financeiro", "Várias áreas"],
+  servicos: ["Consultoria de manutenção e PCM", "Consultoria financeira", "Sistema sob medida", "Diagnóstico de processos", "Marketing", "Ainda não sei"],
   privacidade: "Seus dados são usados para retornar o contato.",
 };
 
 const FOOTER = {
-  tagline: "Sistema de gestão sob medida para empresas de operação.",
+  tagline: "Consultoria e sistemas sob medida para empresas de operação.",
   cols: [
     { h: "Site", items: [
       { label: "Diagnóstico", href: "#diagnostico" },
@@ -258,4 +283,4 @@ const SOBRE = {
   ],
 };
 
-window.LYNUS = { ACCENTS, applyAccent, hexToRgba, NAV, HERO, FEATURES, DIAGNOSTICO, SOLUCOES, VANTAGENS, PROCESSO, FAQ, CONTATO, FOOTER, SOBRE, WHATSAPP_NUMERO, waLink, SO_EMAIL, observeVisible, startVisibility };
+window.LYNUS = { ACCENTS, applyAccent, hexToRgba, NAV, HERO, FEATURES, DIAGNOSTICO, SERVICOS, SOLUCOES, VANTAGENS, PROCESSO, FAQ, CONTATO, FOOTER, SOBRE, WHATSAPP_NUMERO, waLink, SO_EMAIL, observeVisible, startVisibility };

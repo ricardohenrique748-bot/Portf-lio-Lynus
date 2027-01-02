@@ -1,7 +1,7 @@
 /* ============================================================
    LYNUS TECH — App root
    ============================================================ */
-const { Nav, Hero, Features, Diagnostico, SolucoesGrid, Vantagens, Sobre, Processo, Faq, CTASection, Footer, Cursor, PageLoader, ThreeBackground } = window.LynusSections;
+const { Nav, Hero, Features, Diagnostico, ServicosGrid, Vantagens, Sobre, Processo, Faq, CTASection, Footer, Cursor, PageLoader, ThreeBackground } = window.LynusSections;
 
 const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
   "accent": "azul",
@@ -117,7 +117,8 @@ function App() {
         <Hero layout={heroLayout} />
         <Features />
         <Diagnostico />
-        <SolucoesGrid />
+        <ServicosGrid id="servicos" dados={window.LYNUS.SERVICOS} />
+        <ServicosGrid id="sistemas" dados={window.LYNUS.SOLUCOES} />
         <Vantagens />
         <Sobre />
         <Processo />

@@ -1,6 +1,6 @@
 # Lynus Tecnologia
 
-> Empresa brasileira de desenvolvimento de sistemas de gestão sob medida para empresas: compras, estoque e almoxarifado, manutenção (PCM), RH, financeiro, PDV, oficina mecânica, aplicativos e integração com ERP. Sede em São José do Rio Preto (SP), com atendimento online em todo o Brasil.
+> Empresa brasileira de desenvolvimento de sistemas de gestão sob medida para empresas: compras, estoque e almoxarifado, manutenção (PCM), RH, financeiro, PDV, oficina mecânica, aplicativos e integração com ERP. Também presta consultoria de manutenção, PCM e financeiro e serviços de marketing. Sede em São José do Rio Preto (SP), com atendimento online em todo o Brasil.
 
 A Lynus foi fundada por Ricardo Henrique Pereira da Luz, administrador com MBA em Logística, que trabalhou com suprimentos, almoxarifado e planejamento de manutenção antes de desenvolver sistemas. O trabalho começa por um diagnóstico de processos em 7 dias, segue com escopo por escrito e entregas quinzenais, e pode conviver com o ERP fiscal que a empresa já usa. O site não publica tabela de preço: cada proposta é feita depois do diagnóstico.
 
@@ -8,7 +8,7 @@ Contato: WhatsApp +55 99 99175-4232 (https://wa.me/5599991754232) ou ricardoluz@
 
 ## Empresa
 
-- [Página inicial](https://www.lynustech.com.br/): Sistema de gestão empresarial sob medida, também para pequenas empresas. Compras, estoque, RH, financeiro e manutenção. São José do Rio Preto, online no Brasil.
+- [Página inicial](https://www.lynustech.com.br/): Sistema de gestão empresarial sob medida, consultoria de manutenção, PCM e financeiro, e marketing. São José do Rio Preto, online no Brasil.
 
 ## Serviços
 
